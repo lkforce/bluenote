@@ -3,6 +3,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 import hashlib,json,re,time,urllib.request
 from discogs_metadata import snapshot,TITLE
+from tbm_contract import validate as validate_tbm,metadata as tbm_metadata,PATH as TBM_PATH
 
 def encode(value):return (json.dumps(value,ensure_ascii=False,sort_keys=True,indent=2,allow_nan=False)+'\n').encode('utf-8')
 
@@ -37,6 +38,14 @@ def run(root):
     version='v1-'+hashlib.sha256(payload).hexdigest()[:24]
     documents['data/version.json']['data_version']=version
     output={name:encode(doc) for name,doc in documents.items()}
+    tbm_path=root/TBM_PATH
+    if tbm_path.exists():
+        tbm=validate_tbm(json.loads(tbm_path.read_text('utf-8')))
+        for row in tbm['albums']:
+            release=fetch('releases',row['release_id'])
+            row['metadata']=tbm_metadata(row['number'],release,datetime.now(timezone.utc).isoformat(timespec='seconds'))
+            check(row['metadata'])
+        validate_tbm(tbm);output[TBM_PATH]=encode(tbm)
     index=root/'assets/data/search-index.json';search=json.loads(index.read_text('utf-8'));search['data_version']=version
     output['assets/data/search-index.json']=encode(search)
     metadata_index=root/'assets/data/discogs-index.json'

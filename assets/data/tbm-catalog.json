@@ -1,0 +1,215 @@
+{
+  "albums": [
+    {
+      "cover": "assets/images/tbm/tbm-15.png",
+      "metadata": {
+        "artist": "Isao Suzuki Trio / Isao Suzuki Quartet",
+        "expires_at": "2026-11-30T18:58:27+00:00",
+        "retrieved_at": "2026-11-30T12:58:27+00:00",
+        "title": "Blow Up",
+        "tracks": [
+          {
+            "duration": "4:54",
+            "position": "A1",
+            "title": "Aqua Marine"
+          },
+          {
+            "duration": "5:43",
+            "position": "A2",
+            "title": "Everythings Happen To Me"
+          },
+          {
+            "duration": "7:28",
+            "position": "A3",
+            "title": "Blow Up"
+          },
+          {
+            "duration": "5:34",
+            "position": "B1",
+            "title": "Like It Is"
+          },
+          {
+            "duration": "4:58",
+            "position": "B2",
+            "title": "I Can't Get Started"
+          },
+          {
+            "duration": "5:36",
+            "position": "B3",
+            "title": "Low Flight"
+          }
+        ]
+      },
+      "number": 15,
+      "owned": true,
+      "release_id": 4082449,
+      "source_url": "https://www.discogs.com/release/4082449"
+    },
+    {
+      "cover": "assets/images/tbm/tbm-23.png",
+      "metadata": {
+        "artist": "Tsuyoshi Yamamoto Trio",
+        "expires_at": "2026-11-30T18:57:08+00:00",
+        "retrieved_at": "2026-11-30T12:57:08+00:00",
+        "title": "Midnight Sugar",
+        "tracks": [
+          {
+            "duration": "11:58",
+            "position": "A1",
+            "title": "Midnight Sugar"
+          },
+          {
+            "duration": "7:18",
+            "position": "A2",
+            "title": "I'm A Fool To Want You"
+          },
+          {
+            "duration": "6:39",
+            "position": "B1",
+            "title": "The Nearness Of You"
+          },
+          {
+            "duration": "7:12",
+            "position": "B2",
+            "title": "It Could Happen To You"
+          },
+          {
+            "duration": "6:04",
+            "position": "B3",
+            "title": "Sweet Georgia Blues"
+          }
+        ]
+      },
+      "number": 23,
+      "owned": true,
+      "release_id": 1267816,
+      "source_url": "https://www.discogs.com/release/1267816"
+    },
+    {
+      "cover": "assets/images/tbm/tbm-30.png",
+      "metadata": {
+        "artist": "Tsuyoshi Yamamoto Trio",
+        "expires_at": "2026-11-30T18:58:31+00:00",
+        "retrieved_at": "2026-11-30T12:58:31+00:00",
+        "title": "Misty",
+        "tracks": [
+          {
+            "duration": "7:13",
+            "position": "A1",
+            "title": "Misty"
+          },
+          {
+            "duration": "7:59",
+            "position": "A2",
+            "title": "Blues"
+          },
+          {
+            "duration": "6:09",
+            "position": "A3",
+            "title": "Yesterdays"
+          },
+          {
+            "duration": "6:02",
+            "position": "B1",
+            "title": "Honey Suckle Rose"
+          },
+          {
+            "duration": "6:00",
+            "position": "B2",
+            "title": "Smoke Gets In Your Eyes"
+          },
+          {
+            "duration": "6:22",
+            "position": "B3",
+            "title": "I Didn't Know What Time It Was"
+          },
+          {
+            "duration": "4:42",
+            "position": "B4",
+            "title": "Angel Eyes"
+          }
+        ]
+      },
+      "number": 30,
+      "owned": true,
+      "release_id": 4123778,
+      "source_url": "https://www.discogs.com/release/4123778"
+    },
+    {
+      "cover": "assets/images/tbm/tbm-36.png",
+      "metadata": {
+        "artist": "Isao Suzuki Quartet + 1",
+        "expires_at": "2026-11-30T18:57:12+00:00",
+        "retrieved_at": "2026-11-30T12:57:12+00:00",
+        "title": "All Right!",
+        "tracks": [
+          {
+            "duration": "7:56",
+            "position": "A1",
+            "title": "Nemuro"
+          },
+          {
+            "duration": "3:47",
+            "position": "A2",
+            "title": "Time After Time"
+          },
+          {
+            "duration": "6:06",
+            "position": "A3",
+            "title": "Mami's Blues"
+          },
+          {
+            "duration": "4:41",
+            "position": "B1",
+            "title": "Basin Street Blue"
+          },
+          {
+            "duration": "13:37",
+            "position": "B2",
+            "title": "All Right!"
+          }
+        ]
+      },
+      "number": 36,
+      "owned": true,
+      "release_id": 2610957,
+      "source_url": "https://www.discogs.com/release/2610957"
+    },
+    {
+      "cover": "assets/images/tbm/tbm-44.png",
+      "metadata": {
+        "artist": "Isao Suzuki Quartet + 2",
+        "expires_at": "2026-11-30T18:57:16+00:00",
+        "retrieved_at": "2026-11-30T12:57:16+00:00",
+        "title": "Orang-Utan",
+        "tracks": [
+          {
+            "duration": "11:21",
+            "position": "A1",
+            "title": "Blue Road"
+          },
+          {
+            "duration": "7:28",
+            "position": "A2",
+            "title": "Where Are You Going ?"
+          },
+          {
+            "duration": "6:50",
+            "position": "B1",
+            "title": "My One And Only Love"
+          },
+          {
+            "duration": "15:04",
+            "position": "B2",
+            "title": "Orang-Utan"
+          }
+        ]
+      },
+      "number": 44,
+      "owned": true,
+      "release_id": 1577831,
+      "source_url": "https://www.discogs.com/release/1577831"
+    }
+  ],
+  "schema": "tbm-public-v1"
+}
