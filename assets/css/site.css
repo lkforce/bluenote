@@ -163,3 +163,29 @@
 /* Three Blind Mice: same navy, ivory, typography and cover scale as the catalogue. */
 .tbm-heading{display:flex;align-items:center;gap:32px}.tbm-label{width:120px;height:120px;object-fit:contain;flex-shrink:0;border-radius:50%}.tbm-total{color:var(--gold,#b79858);letter-spacing:.12em;font-size:.8rem}.tbm-information{max-width:850px;line-height:1.8}.tbm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:30px 0 70px}.tbm-card{border:1px solid #d9d3c5;background:#f7f3e9;min-width:0}.tbm-cover-wrap{background:#102a45;padding:24px;display:flex;justify-content:center}.tbm-cover{width:var(--album-cover-size,240px);max-width:100%;height:var(--album-cover-size,240px);object-fit:contain}.tbm-card-body{padding:26px}.tbm-title{font-size:1.7rem;line-height:1.25;margin:12px 0}.tbm-artist{font-size:1rem;color:#405770}.tbm-tracks h3{font-size:.78rem;letter-spacing:.14em;margin:22px 0 10px;color:#7c622f}.tbm-tracks ul{list-style:none;padding:0;margin:0}.tbm-tracks li{padding:8px 0;border-bottom:1px solid #e0dbcf;line-height:1.55;overflow-wrap:anywhere}.tbm-card [hidden]{display:none}
 @media(max-width:760px){.tbm-heading{gap:18px;align-items:flex-start}.tbm-label{width:80px;height:80px}.tbm-heading h1{font-size:2rem}.tbm-grid{grid-template-columns:1fr}.tbm-card-body{padding:22px}}
+
+/* Compact mobile covers: keep the original files and desktop presentation. */
+@media(max-width:760px){
+  :root{--album-cover-size:128px}
+  .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .catalog-entry{padding:12px;min-width:0}
+  .catalog-entry>.album-cover-frame{align-self:center;margin-bottom:10px}
+  .catalog-entry>.album-cover-placeholder{width:var(--album-cover-size);max-width:100%;height:var(--album-cover-size);min-height:0;align-self:center;margin-bottom:10px;aspect-ratio:1}
+  .catalog-entry .cover-catalog-number{font-size:32px}
+  .catalog-entry .cover-pending-label{font-size:8px;bottom:5px}
+  .visual-guide-heading.has-cover{grid-template-columns:minmax(0,1fr) var(--album-cover-size);gap:12px;padding:22px 16px}
+  .visual-guide-heading h1{font-size:26px}
+  .visual-guide-artist{font-size:17px}
+  .visual-guide-heading .album-cover-credit{font-size:9px;line-height:1.5}
+  .tbm-cover-wrap{padding:12px}
+  .tbm-heading{padding-top:24px;padding-bottom:20px;gap:12px}
+  .tbm-heading>div{min-width:0}
+  .tbm-label{width:56px;height:56px}
+  .tbm-heading h1{font-size:27px;margin-bottom:10px}
+  .tbm-heading p,.tbm-information{font-size:13px;line-height:1.7}
+  #tbm-status{font-size:12px;line-height:1.7}
+}
+@media(max-width:430px){
+  :root{--album-cover-size:104px}
+  .visual-guide-heading.has-cover{grid-template-columns:minmax(0,1fr) var(--album-cover-size)}
+}
