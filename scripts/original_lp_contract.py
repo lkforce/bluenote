@@ -31,7 +31,7 @@ def metadata(number,release,expected_id,stamp):
             position=t.get('position','')
             if t.get('type_')=='heading':continue
             if t.get('type_')=='index' and t.get('sub_tracks'):walk(t['sub_tracks']);continue
-            if not re.fullmatch(r'[AB](?:[1-9][0-9]*(?:\.[1-9][0-9]*)?)?',position):raise ValueError('non-original LP side positions')
+            if not re.fullmatch(r'[AB](?:[1-9][0-9]*[a-z]?(?:\.[1-9][0-9]*)?)?',position):raise ValueError('non-original LP side positions')
             tracks.append({'position':position,'title':text(t['title']),'duration':text(t.get('duration',''),True)})
             for person in t.get('extraartists',[]):add(person,position)
     walk(release.get('tracklist',[]))
@@ -52,7 +52,7 @@ def validate(doc,mapping):
         a=datetime.fromisoformat(row['retrieved_at']);b=datetime.fromisoformat(row['expires_at'])
         if not a.tzinfo or not b.tzinfo or b-a!=timedelta(hours=6):raise ValueError('original LP freshness')
         for t in row['tracks']:
-            if set(t)!={'position','title','duration'} or not re.fullmatch(r'[AB](?:[1-9][0-9]*(?:\.[1-9][0-9]*)?)?',t['position']):raise ValueError('original LP tracks')
+            if set(t)!={'position','title','duration'} or not re.fullmatch(r'[AB](?:[1-9][0-9]*[a-z]?(?:\.[1-9][0-9]*)?)?',t['position']):raise ValueError('original LP tracks')
             text(t['title']);text(t['duration'],True)
         for p in row['credits']:
             if set(p)!={'name','instrument','tracks'} or not INSTRUMENT.fullmatch(p['instrument']):raise ValueError('non-performing credit')

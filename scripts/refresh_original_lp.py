@@ -9,7 +9,7 @@ def discover():
     for n in [1504,1508]:
         pinned={1504:3137235,1508:2392804}[n]
         raw=fetch('releases',pinned)
-        print('ORIGINAL_DISCOVERY '+json.dumps({'number':n,'pinned':pinned,'formats':raw.get('formats'),'positions':[{'position':t.get('position'),'type':t.get('type_'),'title':t.get('title')} for t in raw.get('tracklist',[])]},ensure_ascii=False),flush=True)
+        print('ORIGINAL_DISCOVERY '+json.dumps({'number':n,'pinned':pinned,'year':raw.get('year'),'notes':raw.get('notes','')[:1400] if n==1504 else '', 'formats':raw.get('formats'),'positions':[{'position':t.get('position'),'type':t.get('type_'),'title':t.get('title')} for t in raw.get('tracklist',[])]},ensure_ascii=False),flush=True)
         url='https://api.discogs.com/database/search?'+urllib.parse.urlencode({'type':'release','label':'Blue Note','catno':'BLP '+str(n),'country':'US','format':'Vinyl','per_page':100})
         token=os.environ.get('DISCOGS_TOKEN','').strip()
         if not re.fullmatch('[A-Za-z0-9_-]{10,200}',token):raise ValueError('Discogs authentication required')
