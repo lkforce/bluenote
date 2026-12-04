@@ -16,7 +16,11 @@ def validate_map(doc):
 def metadata(number,release,expected_id,stamp):
     if number not in NUMBERS or release['id']!=expected_id:raise ValueError('original LP identity')
     if release.get('country')!='US' or not any(s.get('name')=='Blue Note' and re.sub('[^0-9]','',s.get('catno',''))==str(number) for s in release.get('labels',[])):raise ValueError('wrong original LP catalogue/country')
-    if not any(f['name']=='Vinyl' and 'LP' in f.get('descriptions',[]) and not set(f.get('descriptions',[]))&{'10"','Reissue','Repress','Test Pressing','Unofficial Release'} for f in release.get('formats',[])):raise ValueError('original twelve-inch LP required')
+    # This pinned first 12-inch issue recompiles earlier ten-inch sessions.
+    # Discogs flags it Reissue/Remastered but explicitly describes its original pressing.
+    first_twelve=(number,expected_id)==(1504,3137235) and bool(re.search(r'original first pressing',release.get('notes',''),re.I))
+    forbidden={'10"','Repress','Test Pressing','Unofficial Release'}| (set() if first_twelve else {'Reissue'})
+    if not any(f['name']=='Vinyl' and 'LP' in f.get('descriptions',[]) and not set(f.get('descriptions',[]))&forbidden for f in release.get('formats',[])):raise ValueError('original twelve-inch LP required')
     tracks=[];credits=[];seen=set()
     def add(person,positions=''):
         for role in re.split(r',\s*(?![^\[]*\])',person.get('role','')):
