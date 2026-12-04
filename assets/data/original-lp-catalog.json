@@ -345,6 +345,114 @@
       ]
     },
     {
+      "artist": "Bud Powell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": "A4, B3"
+        },
+        {
+          "instrument": "Bass",
+          "name": "George Duvivier",
+          "tracks": "A1 to A3, A5 to B2, B4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Tommy Potter",
+          "tracks": "B5, B6"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": "A1 to A3, A5 to B2, B4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": "A4, B3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Roy Haynes",
+          "tracks": "B5, B6"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bud Powell",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:12:41+00:00",
+      "number": 1504,
+      "release_id": 3137235,
+      "retrieved_at": "2026-12-04T10:12:41+00:00",
+      "source_url": "https://www.discogs.com/release/3137235",
+      "title": "The Amazing Bud Powell, Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Reets And I"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Autumn In New York"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "I Want To Be Happy"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "It Could Happen To You"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Sure Thing"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "Polka Dots And Moonbeams"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Glass Enclosure"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Collard Greens And Black Eyed Peas"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Over The Rainbow"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Audrey"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "You Go To My Head"
+        },
+        {
+          "duration": "",
+          "position": "B6",
+          "title": "Ornithology - Alternate Master"
+        }
+      ]
+    },
+    {
       "artist": "J.J. Johnson",
       "credits": [
         {
@@ -645,6 +753,74 @@
           "duration": "",
           "position": "B3",
           "title": "Prince Albert"
+        }
+      ]
+    },
+    {
+      "artist": "Art Blakey & The Jazz Messengers",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:12:44+00:00",
+      "number": 1508,
+      "release_id": 2392804,
+      "retrieved_at": "2026-12-04T10:12:44+00:00",
+      "source_url": "https://www.discogs.com/release/2392804",
+      "title": "At The Cafe Bohemia Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1a",
+          "title": "Introduction By Art Blakey"
+        },
+        {
+          "duration": "",
+          "position": "A1b",
+          "title": "Sportin' Crowd"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Like Someone In Love"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Yesterdays"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Avila And Tequila"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "I Waited For You"
         }
       ]
     },
