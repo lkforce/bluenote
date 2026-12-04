@@ -1,0 +1,44 @@
+name: Refresh original Blue Note LP metadata
+on:
+  schedule:
+    - cron: '43 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        default: refresh
+        options: [refresh, discover]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: discogs-public-refresh
+  cancel-in-progress: false
+jobs:
+  originals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch pinned original twelve-inch LP metadata
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+        run: python scripts/refresh_original_lp.py ${{ inputs.mode || 'refresh' }}
+      - name: Publish approved LP metadata
+        if: inputs.mode != 'discover'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/data/original-lp-catalog.json
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --check
+          git commit -m 'Refresh Discogs public metadata'
+          git push origin HEAD:main
+      - name: Request Pages build
+        if: inputs.mode != 'discover'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/lkforce/bluenote/pages/builds
