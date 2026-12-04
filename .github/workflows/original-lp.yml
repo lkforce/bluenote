@@ -31,7 +31,8 @@ jobs:
         env:
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
           ORIGINAL_NUMBERS: ${{ inputs.numbers }}
-        run: python scripts/refresh_original_lp.py ${{ inputs.mode || 'refresh' }}
+          ORIGINAL_MODE: ${{ inputs.mode || 'refresh' }}
+        run: python scripts/refresh_original_lp.py
       - name: Publish approved LP metadata
         if: inputs.mode != 'discover'
         run: |

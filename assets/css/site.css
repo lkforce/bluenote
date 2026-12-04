@@ -189,3 +189,25 @@
   :root{--album-cover-size:104px}
   .visual-guide-heading.has-cover{grid-template-columns:minmax(0,1fr) var(--album-cover-size)}
 }
+
+/* Three concise chapters, inspired by Blue Note sleeve typography. */
+.simple-album .visual-guide-heading{background:linear-gradient(115deg,#062447 0%,#064983 65%,#0874bb 100%);border-bottom:7px solid #49b7e8;position:relative;overflow:hidden}
+.simple-album .visual-guide-heading .eyebrow{color:#a9def3;letter-spacing:.22em}
+.simple-album .section-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 34px}
+.simple-album .section-links a{padding:15px 18px;color:#084b80;border:1px solid #c6dce9;background:#f5f9fc;font-weight:600;line-height:1.6}
+.simple-album .section-links a:hover{background:#e4f1f9}
+.simple-album .visual-guide-section{border:1px solid #cddfe9;border-radius:0;box-shadow:none;padding:32px;margin-bottom:28px;background:#fffef9}
+.simple-album .visual-guide-section>h2{color:#07518a;border-bottom:2px solid #83bddc;font-family:Georgia,"Malgun Gothic",serif;font-weight:700;font-size:24px;padding-bottom:17px;margin-bottom:24px}
+.simple-album #history .detail-card{background:transparent;border:0;padding:0;margin-top:22px}
+.simple-album #history .claim-value,.simple-album #history .summary-body{font-size:15px;line-height:1.95}
+.instrument-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}
+.instrument-card{padding:13px 0 13px 15px;border-left:3px solid #1378b7;min-width:0}
+.instrument-card h3{font-size:12px;letter-spacing:.04em;color:#146a9e;margin-bottom:5px}
+.instrument-card p{font-size:15px;margin:0;line-height:1.7;overflow-wrap:anywhere}
+.lp-sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lp-side{min-width:0}.lp-side>h3{color:#fff;background:#07518a;font-size:13px;letter-spacing:.2em;padding:10px 14px;margin:0}
+.lp-track-list{padding:0;list-style:none;margin:0}.lp-track-list li{display:grid;grid-template-columns:35px minmax(0,1fr) auto;gap:9px;align-items:baseline;border-bottom:1px solid #dce7ee;padding:13px 0;font-size:14px;line-height:1.65}
+.lp-position{color:#0874bb;font-weight:700}.lp-title{overflow-wrap:anywhere}.lp-duration{color:#627587;font-size:11px}
+.original-source{font-size:11px;color:#31617c;margin:20px 0 0}.original-source a{text-decoration:underline;text-underline-offset:3px}
+.simple-album .discogs-attribution{font-size:10px;line-height:1.65;color:#657b8b}
+@media(max-width:760px){.simple-album .section-links{gap:7px;margin:18px 0 24px}.simple-album .section-links a{font-size:11px;padding:10px 8px}.simple-album .visual-guide-section{padding:22px 18px}.simple-album .visual-guide-section>h2{font-size:20px}.instrument-grid,.lp-sides{grid-template-columns:1fr}.lp-sides{gap:24px}.instrument-card{padding-block:9px}.simple-album #history .claim-value,.simple-album #history .summary-body{font-size:14px}.lp-track-list li{font-size:14px}}

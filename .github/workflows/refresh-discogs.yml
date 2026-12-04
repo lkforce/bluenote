@@ -7,8 +7,8 @@ on:
       scope:
         description: Approved metadata group
         type: choice
-        default: all
-        options: [all, tbm, bluenote]
+        default: tbm
+        options: [tbm]
 permissions:
   contents: write
   pages: write
@@ -27,7 +27,6 @@ jobs:
           python-version: '3.12'
       - name: Refresh TBM independently with Discogs authentication
         id: tbm
-        if: github.event_name == 'schedule' || inputs.scope != 'bluenote'
         env:
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
         run: python scripts/refresh_discogs.py tbm
@@ -43,26 +42,6 @@ jobs:
           git push origin HEAD:main
       - name: Request Pages build for TBM
         if: steps.tbm.outcome == 'success'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST repos/lkforce/bluenote/pages/builds
-      - name: Refresh Blue Note metadata
-        if: github.event_name == 'schedule' || inputs.scope != 'tbm'
-        env:
-          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
-        run: python scripts/refresh_discogs.py bluenote
-      - name: Commit public metadata refresh
-        if: github.event_name == 'schedule' || inputs.scope != 'tbm'
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data assets/data/search-index.json assets/data/discogs-index.json '*.html'
-          if git diff --cached --quiet; then exit 0; fi
-          git diff --cached --check
-          git commit -m 'Refresh Discogs public metadata'
-          git push origin HEAD:main
-      - name: Request Pages build without changing settings
-        if: github.event_name == 'schedule' || inputs.scope != 'tbm'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method POST repos/lkforce/bluenote/pages/builds

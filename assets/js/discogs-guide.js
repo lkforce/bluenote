@@ -1,33 +1,30 @@
 'use strict';
 (async function () {
-  const root=document.querySelector('.visual-guide');if(!root)return;
-  const target=document.querySelector('#discogs-status');if(!target)return;let data;
-  const artist=document.querySelector('.visual-guide-artist');const initialArtist=artist.textContent;
-  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node;}
-  function clear(){for(const box of document.querySelectorAll('.discogs-live'))box.replaceChildren();artist.textContent=initialArtist;root.dataset.discogsReady='false';target.textContent='Discogs 정보 갱신 대기 또는 6시간 유효기간 만료. 원문에서 확인해 주세요.';}
-  function fresh(){const start=Date.parse(data.retrieved_at),end=Date.parse(data.expires_at),now=Date.now();return Number.isFinite(start)&&Number.isFinite(end)&&start<=now&&now<end&&end-start===21600000;}
-  function cite(box,type){add(box,'p',type==='MASTER'?'Discogs Master 기준':'선택한 Discogs Key Release 기준 · Master 자체 정보와 구분');const a=add(box,'a','Data provided by Discogs.');a.href=type==='MASTER'?data.master_url:data.release_url;}
-  try{
-    const album='blp-'+root.dataset.number;
-    const indexResponse=await fetch('/bluenote/assets/data/discogs-index.json',{cache:'no-store'});if(!indexResponse.ok)throw new Error('metadata index unavailable');
-    const index=await indexResponse.json();const path=index.albums?.[album];
-    if(index.schema_version!==1||index.data_version!==document.querySelector('main').dataset.jsonVersion||!/^\/bluenote\/data\/albums\/blp-1[56]\d{2}\.json$/.test(path||''))throw new Error('metadata package');
-    const response=await fetch(path,{cache:'no-store'});if(!response.ok)throw new Error('metadata unavailable');
-    const documentData=await response.json();const row=documentData.records.find(r=>r.kind==='album_stories'&&r.links.album_key===album&&r.fields.title?.value==='Discogs metadata · 공개 기본 정보');
-    if(!row){target.textContent='Discogs 기본 정보 대조 중 · 기존 출처 확인 자료를 아래에 표시합니다.';return;}
-    data=JSON.parse(row.fields.body.value);
-    if(data.schema!=='discogs-public-v1'||!/^https:\/\/www\.discogs\.com\/master\/\d+$/.test(data.master_url)||!/^https:\/\/www\.discogs\.com\/release\/\d+$/.test(data.release_url))throw new Error('metadata contract');
-    if(!fresh()){clear();return;}
-    if(!initialArtist)artist.textContent=data.artists.join(' / ');
-    target.textContent='Discogs 확인: '+data.retrieved_at+' · Master / Key Release 출처 구분';
-    const genre=document.querySelector('#discogs-genre');add(genre,'h3','Genre / Style');add(genre,'p',data.genres.join(' · '));add(genre,'p',data.styles.join(' · '));cite(genre,'MASTER');
-    const year=document.querySelector('#discogs-year');add(year,'h3','발매 연도');add(year,'p','Master: '+(data.year||'')+' · Key Release: '+(data.release_year||'')+(data.release_country?' · '+data.release_country:''));cite(year,'RELEASE');
-    const tracks=document.querySelector('#discogs-tracks');add(tracks,'h3','Discogs 수록곡');const list=add(tracks,'ol','');for(const t of data.tracklist)add(list,'li',[t.position,t.title,t.duration].filter(Boolean).join(' · '));cite(tracks,data.tracklist_source);
-    const credits=document.querySelector('#discogs-credits');add(credits,'h3','악기별 크레딧');const musicians=add(credits,'ul','');const grouped=new Map();for(const p of data.credits){const key=p.instrument+' — '+p.name;if(!grouped.has(key))grouped.set(key,new Set());if(p.tracks)grouped.get(key).add(p.tracks);}for(const [name,scope] of grouped)add(musicians,'li',name+(scope.size?' ('+[...scope].join('; ')+')':''));add(credits,'p','트랙 표시는 해당 크레딧의 범위입니다.');cite(credits,data.credits_source);
-    const notes=document.querySelector('#discogs-notes');if(data.notes){add(notes,'h3','Discogs Notes · 발췌');const excerpt=data.notes.length>280?data.notes.slice(0,280).replace(/\s+\S*$/,'')+'…':data.notes;add(notes,'p',excerpt);cite(notes,data.notes_source);}
-    setTimeout(clear,Math.max(0,Date.parse(data.expires_at)-Date.now()));
-    document.addEventListener('visibilitychange',()=>{if(!fresh())clear();});
-    window.addEventListener('pageshow',()=>{if(!fresh())clear();});
-    root.dataset.discogsReady='true';root.dataset.discogsMaster=String(data.master_id);root.dataset.discogsTracks=String(data.tracklist.length);
-  }catch{clear();}
+  const root=document.querySelector('.simple-album');if(!root)return;
+  const status=document.getElementById('discogs-status');
+  const musicians=document.getElementById('original-musicians'),tracks=document.getElementById('original-tracks');
+  let data;
+  const names={'Trumpet':'트럼펫','Cornet':'코넷','Alto Saxophone':'알토 색소폰','Tenor Saxophone':'테너 색소폰','Baritone Saxophone':'바리톤 색소폰','Trombone':'트롬본','Piano':'피아노','Organ':'오르간','Guitar':'기타','Vibraphone':'비브라폰','Vibraharp':'비브라폰','Flute':'플루트','Bass':'베이스','Double Bass':'더블 베이스','Drums':'드럼','Percussion':'타악기','Congas':'콩가','Bongos':'봉고','Timpani':'팀파니','Timbales':'팀발레스','Vocals':'보컬'};
+  function add(parent,tag,text,cls){const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;parent.append(n);return n;}
+  function fresh(){const a=Date.parse(data.retrieved_at),b=Date.parse(data.expires_at),now=Date.now();return Number.isFinite(a)&&Number.isFinite(b)&&a<=now&&now<b&&b-a===21600000;}
+  function clear(){musicians.replaceChildren();tracks.replaceChildren();root.dataset.discogsReady='false';status.textContent='오리지널 LP 자료의 갱신을 기다리고 있습니다.';}
+  function cite(box){const p=add(box,'p','','original-source');const a=add(p,'a','Discogs · BLP '+data.number+' · 기준 LP 자료 ↗');a.href=data.source_url;}
+  try {
+    const response=await fetch('/bluenote/assets/data/original-lp-catalog.json',{cache:'no-store',credentials:'omit'});if(!response.ok)throw new Error();
+    const doc=await response.json();if(doc.schema!=='original-lp-v1'||!Array.isArray(doc.albums))throw new Error();
+    data=doc.albums.find(r=>r.number===Number(root.dataset.number));
+    if(!data||!/^https:\/\/www\.discogs\.com\/release\/[1-9][0-9]*$/.test(data.source_url)||!Array.isArray(data.credits)||!Array.isArray(data.tracks)||!fresh()){clear();return;}
+    const grouped=new Map();
+    for(const p of data.credits){if(!grouped.has(p.instrument))grouped.set(p.instrument,[]);const group=grouped.get(p.instrument);if(!group.includes(p.name))group.push(p.name);}
+    const grid=add(musicians,'div','','instrument-grid');
+    for(const [instrument,people] of grouped){const card=add(grid,'article','','instrument-card');add(card,'h3',names[instrument]||instrument);add(card,'p',people.join(' · '));}
+    if(data.credits.some(p=>p.tracks))add(musicians,'p','곡별 참여 범위는 Discogs 원문을 따릅니다.','small-note');cite(musicians);
+    const sides=add(tracks,'div','','lp-sides');
+    for(const side of ['A','B']){const group=add(sides,'article','','lp-side');add(group,'h3',side+' SIDE');const list=add(group,'ol','','lp-track-list');
+      for(const t of data.tracks.filter(t=>t.position.startsWith(side))){const li=add(list,'li','');add(li,'span',t.position,'lp-position');add(li,'span',t.title,'lp-title');if(t.duration)add(li,'small',t.duration,'lp-duration');}}
+    cite(tracks);status.textContent='오리지널 12인치 LP 수록 구성 기준 · Discogs 확인 '+data.retrieved_at.slice(0,10);
+    root.dataset.discogsReady='true';root.dataset.discogsTracks=String(data.tracks.length);
+    setInterval(()=>{if(!fresh())clear();},30000);
+    document.addEventListener('visibilitychange',()=>{if(!fresh())clear();});window.addEventListener('pageshow',()=>{if(!fresh())clear();});
+  } catch {clear();}
 })();

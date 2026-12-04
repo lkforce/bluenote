@@ -42,4 +42,7 @@ def refresh():
     result=validate({'schema':'original-lp-v1','albums':[rows[n] for n in sorted(rows)]},mapping)
     path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(encode(result))
     print('Original LP summary:',count,'refreshed; held numbers:',failed,flush=True)
-if __name__=='__main__':(discover if sys.argv[1:]==['discover'] else refresh)()
+if __name__=='__main__':
+    mode=sys.argv[1] if len(sys.argv)>1 else os.environ.get('ORIGINAL_MODE','refresh')
+    if mode not in ('discover','refresh'):raise ValueError('invalid LP task mode')
+    (discover if mode=='discover' else refresh)()
