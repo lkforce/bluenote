@@ -1,4 +1,7583 @@
 {
-  "albums": [],
+  "albums": [
+    {
+      "artist": "Miles Davis",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Jackie McLean",
+          "tracks": "A5, B1 to B4, B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Oscar Pettiford",
+          "tracks": "A5, B1 to B4, B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "A1 to A4, A6, B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A1 to A4, A6, B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": "A5, B1 to B4, B6"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Gil Coggins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Jimmy Heath",
+          "tracks": "A1 to A4, A6, B5"
+        },
+        {
+          "instrument": "Trombone",
+          "name": "J.J. Johnson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Miles Davis",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:04+00:00",
+      "number": 1501,
+      "release_id": 2733330,
+      "retrieved_at": "2026-12-04T10:01:04+00:00",
+      "source_url": "https://www.discogs.com/release/2733330",
+      "title": "Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Tempus Fugit"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Kelo"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Enigma"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Ray's Idea"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "How Deep Is The Ocean"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "C.T.A. (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Dear Old Stockholm"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Chance It"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Yesterdays"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Donna (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "C.T.A."
+        },
+        {
+          "duration": "",
+          "position": "B6",
+          "title": "Would'n You (Alternate Master)"
+        }
+      ]
+    },
+    {
+      "artist": "Miles Davis",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Jackie McLean",
+          "tracks": "A3, A6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Oscar Pettiford",
+          "tracks": "A3, A6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "A1, A2, A4, A5, B1 to B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A1, A2, A4, A5, B1 to B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": "A3, A6"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Gil Coggins",
+          "tracks": "A3 to A6, B4"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": "A1, A2, B1 to B3, B5"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Jimmy Heath",
+          "tracks": "A4, A5, B4"
+        },
+        {
+          "instrument": "Trombone",
+          "name": "J.J. Johnson",
+          "tracks": "A3 to A6, B4"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Miles Davis",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:08+00:00",
+      "number": 1502,
+      "release_id": 2108054,
+      "retrieved_at": "2026-12-04T10:01:08+00:00",
+      "source_url": "https://www.discogs.com/release/2108054",
+      "title": "Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Take Off"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Weirdo"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Wouldn't You"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "I Waited For You"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Ray's Idea (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "Donna"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Well You Needn't"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "The Leap"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Lazy Susan"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Tempus Fugit (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "It Never Entered My Mind"
+        }
+      ]
+    },
+    {
+      "artist": "Bud Powell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": "A1 to A3, A6 to B2, B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Tommy Potter",
+          "tracks": "A4, A5, B3 to B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": "A1 to A3, A6 to B2, B6"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Roy Haynes",
+          "tracks": "A4, A5, B3 to B5"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bud Powell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Sonny Rollins",
+          "tracks": "A4, A5, B3, B5"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Fats Navarro",
+          "tracks": "A4, A5, B3, B5"
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:11+00:00",
+      "number": 1503,
+      "release_id": 2132206,
+      "retrieved_at": "2026-12-04T10:01:11+00:00",
+      "source_url": "https://www.discogs.com/release/2132206",
+      "title": "The Amazing Bud Powell (Volume 1)",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Un Poco Loco (1st Take)"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Un Poco Loco (2nd Take)"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Un Poco Loco"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Dance Of The Infidels"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "52nd St. Theme"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "It Could Happen To You (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "A Night In Tunisia"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "A Night In Tunisia (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Wail"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Ornithology"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Bouncing With Bud"
+        },
+        {
+          "duration": "",
+          "position": "B6",
+          "title": "Parisian Thoroughfare"
+        }
+      ]
+    },
+    {
+      "artist": "J.J. Johnson",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Charles Mingus",
+          "tracks": "B1 to B5"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Congas [Conga Drum]",
+          "name": "Sabu Martinez",
+          "tracks": "B1 to B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "John Lewis (2)",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Wynton Kelly",
+          "tracks": "B1 to B5"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Jimmy Heath",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Baritone Saxophone",
+          "name": "Jimmy Heath",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Trombone",
+          "name": "J.J. Johnson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Clifford Brown",
+          "tracks": "A1 to A5"
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:18+00:00",
+      "number": 1505,
+      "release_id": 3149273,
+      "retrieved_at": "2026-12-04T10:01:18+00:00",
+      "source_url": "https://www.discogs.com/release/3149273",
+      "title": "The Eminent Jay Jay Johnson Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Turnpike"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Lover Man"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Get Happy"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Sketch 1"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Capri"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Jay"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Old Devil Moon"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "It's You Or No One"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Too Marvelous For Words"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Coffee Pot"
+        }
+      ]
+    },
+    {
+      "artist": "J.J. Johnson",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Charles Mingus",
+          "tracks": "B4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": "A1 to A3, B1 to B3"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "A4, A5, B5"
+        },
+        {
+          "instrument": "Congas [Conga Drum]",
+          "name": "Sabu Martinez",
+          "tracks": "B4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": "A1 to A3, B1 to B3"
+        },
+        {
+          "instrument": "Piano",
+          "name": "John Lewis (2)",
+          "tracks": "A4, A5, B5"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Wynton Kelly",
+          "tracks": "B4"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": "A1 to A3, B1 to B3"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Jimmy Heath",
+          "tracks": "A4, A5, B5"
+        },
+        {
+          "instrument": "Baritone Saxophone",
+          "name": "Jimmy Heath",
+          "tracks": "A4, A5, B5"
+        },
+        {
+          "instrument": "Trombone",
+          "name": "J.J. Johnson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Clifford Brown",
+          "tracks": "A4, A5, B5"
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:21+00:00",
+      "number": 1506,
+      "release_id": 1995260,
+      "retrieved_at": "2026-12-04T10:01:21+00:00",
+      "source_url": "https://www.discogs.com/release/1995260",
+      "title": "The Eminent Jay Jay Johnson Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "\"Daylie\" Double"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Pennies From Heaven"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "You're Mine You"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Turnpike (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "It Could Happen To You"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Groovin'"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Portrait Of Jennie"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Viscosity"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Time After Time"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Capri (Alternate Master)"
+        }
+      ]
+    },
+    {
+      "artist": "Art Blakey & The Jazz Messengers",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:25+00:00",
+      "number": 1507,
+      "release_id": 2084270,
+      "retrieved_at": "2026-12-04T10:01:25+00:00",
+      "source_url": "https://www.discogs.com/release/2084270",
+      "title": "At The Cafe Bohemia Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Soft Winds"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "The Theme"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Minor's Holiday"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Alone Together"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Prince Albert"
+        }
+      ]
+    },
+    {
+      "artist": "Milt Jackson / John Lewis (2) / Percy Heath / Kenny Clarke / Lou Donaldson / The Thelonious Monk Quintet",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": "A1 to A5, B5"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Sahib Shihab",
+          "tracks": "A6 to B2, B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Al McKibbon",
+          "tracks": "A6 to B2, B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "John Simmons",
+          "tracks": "B3, B4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "A1 to A5, B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A6 to B2, B6"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": "A1 to A5, B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Shadow Wilson",
+          "tracks": "B3, B4"
+        },
+        {
+          "instrument": "Piano",
+          "name": "John Lewis (2)",
+          "tracks": "A1 to A5, B5"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Thelonious Monk",
+          "tracks": "A6 to B4, B6"
+        },
+        {
+          "instrument": "Vibraphone [Vibes]",
+          "name": "Milt Jackson",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:32+00:00",
+      "number": 1509,
+      "release_id": 3382409,
+      "retrieved_at": "2026-12-04T10:01:32+00:00",
+      "source_url": "https://www.discogs.com/release/3382409",
+      "title": "Milt Jackson With John Lewis, Percy Heath, Kenny Clarke, Lou Donaldson And The Thelonious Monk Quintet",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Lillie"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Tahiti"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "What's New"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Bags' Groove"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "On The Scene"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "Willow Weep For Me"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Criss Cross"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Eronel"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Mysterioso (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Evidence"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Lillie (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B6",
+          "title": "Four In One  (Alternate Master)"
+        }
+      ]
+    },
+    {
+      "artist": "Thelonious Monk",
+      "credits": [
+        {
+          "instrument": "Piano",
+          "name": "Thelonious Monk",
+          "tracks": ""
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Sahib Shihab",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Bob Paige",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "George Taitt",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "A3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A3"
+        },
+        {
+          "instrument": "Bass",
+          "name": "John Simmons",
+          "tracks": "A4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Shadow Wilson",
+          "tracks": "A4"
+        },
+        {
+          "instrument": "Vibraphone",
+          "name": "Milt Jackson",
+          "tracks": "A4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "A5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A5"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Sahib Shihab",
+          "tracks": "A6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Bob Paige",
+          "tracks": "A6"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A6"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "George Taitt",
+          "tracks": "A6"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Danny Quebec West",
+          "tracks": "B1"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "B1"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "B1"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Billy Smith",
+          "tracks": "B1"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Idrees Sulieman",
+          "tracks": "B1"
+        },
+        {
+          "instrument": "Bass",
+          "name": "John Simmons",
+          "tracks": "B2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Shadow Wilson",
+          "tracks": "B2"
+        },
+        {
+          "instrument": "Vibraphone",
+          "name": "Milt Jackson",
+          "tracks": "B2"
+        },
+        {
+          "instrument": "Bass",
+          "name": "John Simmons",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Shadow Wilson",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Vibraphone",
+          "name": "Milt Jackson",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "B4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "B4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "B5"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Danny Quebec West",
+          "tracks": "B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "B6"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "B6"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Billy Smith",
+          "tracks": "B6"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Idrees Sulieman",
+          "tracks": "B6"
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:35+00:00",
+      "number": 1510,
+      "release_id": 2587385,
+      "retrieved_at": "2026-12-04T10:01:35+00:00",
+      "source_url": "https://www.discogs.com/release/2587385",
+      "title": "Genius Of Modern Music (Volume One)",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "'Round Midnight"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Off Minor"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Ruby My Dear"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "I Mean You"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "April In Paris"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "In Walked Bud"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Thelonious"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Epistrophy"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Misterioso"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Well You Needn't"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Introspection"
+        },
+        {
+          "duration": "",
+          "position": "B6",
+          "title": "Humph"
+        }
+      ]
+    },
+    {
+      "artist": "Thelonious Monk",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Danny Quebec West",
+          "tracks": "A5, A6"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Sahib Shihab",
+          "tracks": "B1, B2, B4 to B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Al McKibbon",
+          "tracks": "B1, B2, B6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Bob Paige",
+          "tracks": "B4, B5"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "A5, A6, B3"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Nelson Boyd",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A5 to B6"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Thelonious Monk",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Billy Smith",
+          "tracks": "A5, A6"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Lucky Thompson",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "George Taitt",
+          "tracks": "B4, B5"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Idrees Sulieman",
+          "tracks": "A5, A6"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Vibraphone",
+          "name": "Milt Jackson",
+          "tracks": "B1, B2, B6"
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:38+00:00",
+      "number": 1511,
+      "release_id": 5824970,
+      "retrieved_at": "2026-12-04T10:01:38+00:00",
+      "source_url": "https://www.discogs.com/release/5824970",
+      "title": "Genius Of Modern Music Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Carolina Moon"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Hornin' In"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Skippy"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Let's Cool One"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Suburban Eyes"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "Evonce"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Straight No Chaser"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Four In One"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Nice Work"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Monk's Mood"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Who Knows"
+        },
+        {
+          "duration": "",
+          "position": "B6",
+          "title": "Ask Me Now"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Bay Perry",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Thornel Schwartz",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:42+00:00",
+      "number": 1512,
+      "release_id": 658934,
+      "retrieved_at": "2026-12-04T10:01:42+00:00",
+      "source_url": "https://www.discogs.com/release/658934",
+      "title": "A New Star - A New Sound, Vol. 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "The Way You Look Tonight"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "You Get 'Cha"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Midnight Sun"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Lady Be Good"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "The High And The Mighty"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "But Not For Me"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "The Preacher"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Tenderly"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Joy"
+        }
+      ]
+    },
+    {
+      "artist": "Thad Jones",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Oscar Pettiford",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Shadow Wilson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tommy Flanagan",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Billy Mitchell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Thad Jones",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:46+00:00",
+      "number": 1513,
+      "release_id": 3366337,
+      "retrieved_at": "2026-12-04T10:01:46+00:00",
+      "source_url": "https://www.discogs.com/release/3366337",
+      "title": "Detroit-New York Junction",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Blue Room"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Tarriff"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Little Girl Blue"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Scratch"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Zec"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Thornel Schwartz",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:49+00:00",
+      "number": 1514,
+      "release_id": 10112432,
+      "retrieved_at": "2026-12-04T10:01:49+00:00",
+      "source_url": "https://www.discogs.com/release/10112432",
+      "title": "A New Star - A New Sound (Volume 2)",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "The Champ"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Bayou"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Deep Purple"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Moonlight In Vermont"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Ready 'N Able"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Turquoise"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Bubbis"
+        }
+      ]
+    },
+    {
+      "artist": "Jutta Hipp",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Peter Ind",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Ed Thigpen",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Jutta Hipp",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:52+00:00",
+      "number": 1515,
+      "release_id": 3384780,
+      "retrieved_at": "2026-12-04T10:01:52+00:00",
+      "source_url": "https://www.discogs.com/release/3384780",
+      "title": "At The Hickory House Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Take Me In Your Arms"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Dear Old Stockholm"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Billie's Bounce"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "I'll Remember April"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Lady Bird"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Mad About The Boy"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Ain't Misbehavin'"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "These Foolish Things"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Jeepers Creepers"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "The Moon Was Yellow"
+        }
+      ]
+    },
+    {
+      "artist": "Jutta Hipp",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Peter Ind",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Ed Thigpen",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Jutta Hipp",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:56+00:00",
+      "number": 1516,
+      "release_id": 3384785,
+      "retrieved_at": "2026-12-04T10:01:56+00:00",
+      "source_url": "https://www.discogs.com/release/3384785",
+      "title": "At The Hickory House Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Gone With The Wind"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "After Hours"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "The Squirrel"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "We'll Be Together Again"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Horacio"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "I Married An Angel"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Moonlight In Vermont"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Star Eyes"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "If I Had You"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "My Heart Stood Still"
+        }
+      ]
+    },
+    {
+      "artist": "Gil Mellé",
+      "credits": [
+        {
+          "instrument": "Baritone Saxophone",
+          "name": "Gil Mellé",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Oscar Pettiford",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Ed Thigpen",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Joe Cinderella",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Eddie Bert",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:01:59+00:00",
+      "number": 1517,
+      "release_id": 3376799,
+      "retrieved_at": "2026-12-04T10:01:59+00:00",
+      "source_url": "https://www.discogs.com/release/3376799",
+      "title": "Patterns In Jazz",
+      "tracks": [
+        {
+          "duration": "4:48",
+          "position": "A1",
+          "title": "The Set Break"
+        },
+        {
+          "duration": "5:13",
+          "position": "A2",
+          "title": "Weird Valley"
+        },
+        {
+          "duration": "9:05",
+          "position": "A3",
+          "title": "The Arab Barber Blues"
+        },
+        {
+          "duration": "8:17",
+          "position": "B1",
+          "title": "Nice Question"
+        },
+        {
+          "duration": "4:55",
+          "position": "B2",
+          "title": "Moonlight In Vermont"
+        },
+        {
+          "duration": "4:34",
+          "position": "B3",
+          "title": "Long Ago And Far Away"
+        }
+      ]
+    },
+    {
+      "artist": "Horace Silver / Art Blakey & The Jazz Messengers",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:02+00:00",
+      "number": 1518,
+      "release_id": 2301336,
+      "retrieved_at": "2026-12-04T10:02:02+00:00",
+      "source_url": "https://www.discogs.com/release/2301336",
+      "title": "Horace Silver And The Jazz Messengers",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Room 608"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Creepin' In"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Stop Time"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "To Whom It May Concern"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Hippy"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "The Preacher"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Hankerin'"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Doodlin'"
+        }
+      ]
+    },
+    {
+      "artist": "Herbie Nichols Trio",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Al McKibbon",
+          "tracks": "A1 to  A5, B4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Teddy Kotick",
+          "tracks": "B1 to B3, B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Herbie Nichols",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:06+00:00",
+      "number": 1519,
+      "release_id": 2064249,
+      "retrieved_at": "2026-12-04T10:02:06+00:00",
+      "source_url": "https://www.discogs.com/release/2064249",
+      "title": "Herbie Nichols Trio",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "The Gig"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "House Party Starting"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Chit-Chatting"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "The Lady Sings The Blues"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Terpsichore"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Spinning Song"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Query"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Wildflower"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Hangover Triangle"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Mine"
+        }
+      ]
+    },
+    {
+      "artist": "Horace Silver",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": "A2, A3, A6"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "A1, A5"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "B1 to B3, B5, B6"
+        },
+        {
+          "instrument": "Congas",
+          "name": "Sabu Martinez",
+          "tracks": "A4, B4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": "A1 to A3, A5 to B3, B5, B6"
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:09+00:00",
+      "number": 1520,
+      "release_id": 7694307,
+      "retrieved_at": "2026-12-04T10:02:09+00:00",
+      "source_url": "https://www.discogs.com/release/7694307",
+      "title": "Horace Silver Trio",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Safari"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Ecaroh"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Prelude To A Kiss"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Message From Kenya"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Horoscope"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "Yeah"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "How About You"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "I Remember You"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Opus De Funk"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Nothing But The Soul"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Silverware"
+        },
+        {
+          "duration": "",
+          "position": "B6",
+          "title": "Day In Day Out"
+        }
+      ]
+    },
+    {
+      "artist": "Art Blakey Quintet",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Clifford Brown",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:12+00:00",
+      "number": 1521,
+      "release_id": 2108341,
+      "retrieved_at": "2026-12-04T10:02:12+00:00",
+      "source_url": "https://www.discogs.com/release/2108341",
+      "title": "A Night At Birdland, Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Split Kick"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Once In A While"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Quicksilver"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "A Night In Tunisia"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Mayreh"
+        }
+      ]
+    },
+    {
+      "artist": "Art Blakey Quintet",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Clifford Brown",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:16+00:00",
+      "number": 1522,
+      "release_id": 5184760,
+      "retrieved_at": "2026-12-04T10:02:16+00:00",
+      "source_url": "https://www.discogs.com/release/5184760",
+      "title": "A Night At Birdland, Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Wee-Dot"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "If I Had You"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Quicksilver (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Now's The Time"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Confirmation"
+        }
+      ]
+    },
+    {
+      "artist": "Kenny Burrell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas [Conga Drum]",
+          "name": "Candido",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tommy Flanagan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:19+00:00",
+      "number": 1523,
+      "release_id": 3386944,
+      "retrieved_at": "2026-12-04T10:02:19+00:00",
+      "source_url": "https://www.discogs.com/release/3386944",
+      "title": "Introducing Kenny Burrell",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "This Time The Dream's On Me"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Fugue'n Blues"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Takeela"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Weaver Of Dreams"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Delilah"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Rhythmorama"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Blues For Skeeter"
+        }
+      ]
+    },
+    {
+      "artist": "Kenny Dorham",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Sam Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Arthur Edgehill",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bobby Timmons",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "J.R. Monterose",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:23+00:00",
+      "number": 1524,
+      "release_id": 3386905,
+      "retrieved_at": "2026-12-04T10:02:23+00:00",
+      "source_url": "https://www.discogs.com/release/3386905",
+      "title": "'Round About Midnight At The Cafe Bohemia",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Monaco"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "'Round About Midnight"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Mexico City"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "A Night In Tunisia"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Autumn In New York"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Hill's Edge"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Thornel Schwartz",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:26+00:00",
+      "number": 1525,
+      "release_id": 2838555,
+      "retrieved_at": "2026-12-04T10:02:26+00:00",
+      "source_url": "https://www.discogs.com/release/2838555",
+      "title": "At The Organ, Volume 3",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Judo Mambo"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Willow Weep For Me"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Lover Come Back To Me"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Well You Needn't"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Fiddlin' The Minors"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Autumn Leaves"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "I Cover The Waterfront"
+        }
+      ]
+    },
+    {
+      "artist": "Clifford Brown",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Gigi Gryce",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": "B1 to B5"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": "B1 to B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Flute",
+          "name": "Gigi Gryce",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Elmo Hope",
+          "tracks": "B1 to B5"
+        },
+        {
+          "instrument": "Piano",
+          "name": "John Lewis (2)",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Charlie Rouse",
+          "tracks": "A1 to A5"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Clifford Brown",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:30+00:00",
+      "number": 1526,
+      "release_id": 3363982,
+      "retrieved_at": "2026-12-04T10:02:30+00:00",
+      "source_url": "https://www.discogs.com/release/3363982",
+      "title": "Memorial Album",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Hymn Of The Orient"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Easy Living"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Minor Mood"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Cherokee"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Wail Bait"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Brownie Speaks"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "De-Dah"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Cookin'"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "You Go To My Head"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Carving The Rock"
+        }
+      ]
+    },
+    {
+      "artist": "Thad Jones",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Barry Harris (2)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Billy Mitchell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Thad Jones",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:33+00:00",
+      "number": 1527,
+      "release_id": 3366345,
+      "retrieved_at": "2026-12-04T10:02:33+00:00",
+      "source_url": "https://www.discogs.com/release/3366345",
+      "title": "The Magnificent Thad Jones",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "April In Paris"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Billie-Doo"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "If I Love Again"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "If Someone Had Told Me"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Thedia"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Thornel Schwartz",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:37+00:00",
+      "number": 1528,
+      "release_id": 3707557,
+      "retrieved_at": "2026-12-04T10:02:37+00:00",
+      "source_url": "https://www.discogs.com/release/3707557",
+      "title": "At Club \"Baby Grand\" Wilmington, Delaware, Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Sweet Georgia Brown"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Where Or When"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "The Preacher"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Rosetta"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Thornel Schwartz",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:40+00:00",
+      "number": 1529,
+      "release_id": 2777685,
+      "retrieved_at": "2026-12-04T10:02:40+00:00",
+      "source_url": "https://www.discogs.com/release/2777685",
+      "title": "At Club \"Baby Grand\" Wilmington, Delaware, Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Caravan"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Love Is A Many Splendored Thing"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Get Happy"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "It's Allright With Me"
+        }
+      ]
+    },
+    {
+      "artist": "Jutta Hipp / Zoot Sims",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Ahmed Abdul-Malik",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Ed Thigpen",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Jutta Hipp",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Zoot Sims",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Jerry Lloyd (2)",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:43+00:00",
+      "number": 1530,
+      "release_id": 1106770,
+      "retrieved_at": "2026-12-04T10:02:43+00:00",
+      "source_url": "https://www.discogs.com/release/1106770",
+      "title": "Jutta Hipp With Zoot Sims",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Just Blues"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Violets For Your Furs"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Down Home"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Almost Like Being In Love"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Wee-Dot"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Too Close For Comfort"
+        }
+      ]
+    },
+    {
+      "artist": "Fats Navarro",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Ernie Henry",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Nelson Boyd",
+          "tracks": "A1 to A6, B4, B5"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Tommy Potter",
+          "tracks": "B1, B2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Roy Haynes",
+          "tracks": "B1, B2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Shadow Wilson",
+          "tracks": "A1 to A6, B4, B5"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bud Powell",
+          "tracks": "B1, B2"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tadd Dameron",
+          "tracks": "A1 to A6, B4, B5"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Milt Jackson",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Vibraphone [Vibes]",
+          "name": "Milt Jackson",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Charlie Rouse",
+          "tracks": "A1 to A6, B4, B5"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Sonny Rollins",
+          "tracks": "B1, B2"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Fats Navarro",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Howard McGhee",
+          "tracks": "B3"
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:47+00:00",
+      "number": 1531,
+      "release_id": 3367746,
+      "retrieved_at": "2026-12-04T10:02:47+00:00",
+      "source_url": "https://www.discogs.com/release/3367746",
+      "title": "The Fabulous Fats Navarro Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Our Delight (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Our Delight"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "The Squirrel (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "The Squirrel"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "The Chase (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "The Chase"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Wail (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Bouncing With Bud (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Double Talk"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Dameronia (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Dameronia"
+        }
+      ]
+    },
+    {
+      "artist": "Fats Navarro",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Ernie Henry",
+          "tracks": "B1, B4, B5"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": "A1 to B1, B4, B5"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Tommy Potter",
+          "tracks": "B2, B3"
+        },
+        {
+          "instrument": "Bongos",
+          "name": "Chino Pozo",
+          "tracks": "A1 to A6"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": "A1 to B1, B4, B5"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Roy Haynes",
+          "tracks": "B2, B3"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bud Powell",
+          "tracks": "B2, B3"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tadd Dameron",
+          "tracks": "A1 to A6"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Milt Jackson",
+          "tracks": "B1, B4, B5"
+        },
+        {
+          "instrument": "Vibraphone [Vibes]",
+          "name": "Milt Jackson",
+          "tracks": "B1, B4, B5"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Allen Eager",
+          "tracks": "A1 to A6"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Sonny Rollins",
+          "tracks": "B2, B3"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Wardell Gray",
+          "tracks": "A1 to A6"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Fats Navarro",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Howard McGhee",
+          "tracks": "B1, B4, B5"
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:50+00:00",
+      "number": 1532,
+      "release_id": 3367715,
+      "retrieved_at": "2026-12-04T10:02:50+00:00",
+      "source_url": "https://www.discogs.com/release/3367715",
+      "title": "The Fabulous Fats Navarro Volume 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Lady Bird (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Lady Bird"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Jahbero (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Jahbero"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Symphonette (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "Symphonette"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Double Talk (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Bouncing With Bud (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Dance Of The Infidels (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "The Skunk (Alternate Master)"
+        },
+        {
+          "duration": "",
+          "position": "B5",
+          "title": "Boperation"
+        }
+      ]
+    },
+    {
+      "artist": "Johnny Griffin",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Wynton Kelly",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Johnny Griffin",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:54+00:00",
+      "number": 1533,
+      "release_id": 3382301,
+      "retrieved_at": "2026-12-04T10:02:54+00:00",
+      "source_url": "https://www.discogs.com/release/3382301",
+      "title": "Introducing Johnny Griffin",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Mil Dew"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Chicago Calling"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "These Foolish Things"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "The Boy Next Door"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Nice And Easy"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "It's Allright With Me"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Lover Man"
+        }
+      ]
+    },
+    {
+      "artist": "Paul Chambers Sextet",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "John Coltrane",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:02:57+00:00",
+      "number": 1534,
+      "release_id": 3384826,
+      "retrieved_at": "2026-12-04T10:02:57+00:00",
+      "source_url": "https://www.discogs.com/release/3384826",
+      "title": "Whims Of Chambers",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Omicron"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Whims Of Chambers"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Nita"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "We Six"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Dear Ann"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Tale Of The Fingers"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Just For The Love"
+        }
+      ]
+    },
+    {
+      "artist": "Kenny Dorham",
+      "credits": [
+        {
+          "instrument": "Baritone Saxophone",
+          "name": "Cecil Payne",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Oscar Pettiford",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "B1 to B3"
+        },
+        {
+          "instrument": "Congas",
+          "name": "Carlos \"Patato\" Valdes",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "J.J. Johnson",
+          "tracks": "A1 to A4"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:00+00:00",
+      "number": 1535,
+      "release_id": 879191,
+      "retrieved_at": "2026-12-04T10:03:00+00:00",
+      "source_url": "https://www.discogs.com/release/879191",
+      "title": "Afro-Cuban",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Afrodisia"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Lotus Flower"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Minor's Holiday"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Basheer's Dream"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "K.D.'s Motion"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "The Villa"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Venita's Dance"
+        }
+      ]
+    },
+    {
+      "artist": "J.R. Monterose",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Wilbur Ware",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "J.R. Monterose",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Ira Sullivan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:04+00:00",
+      "number": 1536,
+      "release_id": 3367767,
+      "retrieved_at": "2026-12-04T10:03:04+00:00",
+      "source_url": "https://www.discogs.com/release/3367767",
+      "title": "J.R. Monterose",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Wee-Jay"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "The Third"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Bobbie Pin"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Marc V"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Ka-Link"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Beauteous"
+        }
+      ]
+    },
+    {
+      "artist": "Lou Donaldson",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": "A4, A5, B2"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "A1 to A3, A6, B1, B3, B4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A1 to A3, A6, B1, B3, B4"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": "A4, A5, B2"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Elmo Hope",
+          "tracks": "B1, B3, B4"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": "A1 to A6, B2"
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Matthew Gee",
+          "tracks": "B1, B3, B4"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Blue Mitchell",
+          "tracks": "A1 to A3, A6"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": "B1, B3, B4"
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:07+00:00",
+      "number": 1537,
+      "release_id": 4004648,
+      "retrieved_at": "2026-12-04T10:03:07+00:00",
+      "source_url": "https://www.discogs.com/release/4004648",
+      "title": "Quartet / Quintet / Sextet",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "If I Love Again"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Down Home"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "The Best Things In Life Are Free"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Lou's Blues"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Cheek To Cheek"
+        },
+        {
+          "duration": "",
+          "position": "A6",
+          "title": "Sweet Juice"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "The Stroller"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Roccus"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Caracas"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Moe's Bluff"
+        }
+      ]
+    },
+    {
+      "artist": "Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Clarence Sharpe",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Wilbur Ware",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:11+00:00",
+      "number": 1538,
+      "release_id": 1374978,
+      "retrieved_at": "2026-12-04T10:03:11+00:00",
+      "source_url": "https://www.discogs.com/release/1374978",
+      "title": "Indeed!",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Roccus"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Reggie Of Chester"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "The Lady"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Little T"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Gaza Strip"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Stand By"
+        }
+      ]
+    },
+    {
+      "artist": "The Horace Silver Quintet",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Louis Hayes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:14+00:00",
+      "number": 1539,
+      "release_id": 2971926,
+      "retrieved_at": "2026-12-04T10:03:14+00:00",
+      "source_url": "https://www.discogs.com/release/2971926",
+      "title": "6 Pieces Of Silver",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Cool Eyes"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Shirl"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Camouflage"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Enchantment"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Senor Blues"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Virgo"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "For Heaven's Sake"
+        }
+      ]
+    },
+    {
+      "artist": "Hank Mobley / Donald Byrd / Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Charlie Persip",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:17+00:00",
+      "number": 1540,
+      "release_id": 4005186,
+      "retrieved_at": "2026-12-04T10:03:17+00:00",
+      "source_url": "https://www.discogs.com/release/4005186",
+      "title": "Hank Mobley With Donald Byrd And Lee Morgan",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Touch And Go"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Double Whammy"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Barrel Of Funk"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Mobleymania"
+        }
+      ]
+    },
+    {
+      "artist": "Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Kenny Rodgers",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Charlie Persip",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:21+00:00",
+      "number": 1541,
+      "release_id": 4005101,
+      "retrieved_at": "2026-12-04T10:03:21+00:00",
+      "source_url": "https://www.discogs.com/release/4005101",
+      "title": "Volume 2 - Sextet",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Whisper Not"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Latin Hangover"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "His Sister"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Slightly Hep"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Where Am I"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "D's Fink"
+        }
+      ]
+    },
+    {
+      "artist": "Sonny Rollins",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Gene Ramey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Wynton Kelly",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Sonny Rollins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:24+00:00",
+      "number": 1542,
+      "release_id": 9156139,
+      "retrieved_at": "2026-12-04T10:03:24+00:00",
+      "source_url": "https://www.discogs.com/release/9156139",
+      "title": "Sonny Rollins",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Decision"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Bluesnote"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "How Are Things In Glocca Morra"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Plain Jane"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Sonnysphere"
+        }
+      ]
+    },
+    {
+      "artist": "Kenny Burrell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Oscar Pettiford",
+          "tracks": "A4 to B4"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Sam Jones",
+          "tracks": "A3"
+        },
+        {
+          "instrument": "Congas",
+          "name": "Candido",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Arthur Edgehill",
+          "tracks": "A3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Clarke",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Shadow Wilson",
+          "tracks": "A4 to B4"
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bobby Timmons",
+          "tracks": "A3"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tommy Flanagan",
+          "tracks": "A1, A4 to B4"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Frank Foster",
+          "tracks": "B2 to B4"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "J.R. Monterose",
+          "tracks": "A3"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Kenny Dorham",
+          "tracks": "A3"
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:28+00:00",
+      "number": 1543,
+      "release_id": 3377796,
+      "retrieved_at": "2026-12-04T10:03:28+00:00",
+      "source_url": "https://www.discogs.com/release/3377796",
+      "title": "Kenny Burrell",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Get Happy"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "But Not For Me"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Mexico City"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Moten Swing"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Cheeta"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Now See How You Are"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Phinupi"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "How About You"
+        }
+      ]
+    },
+    {
+      "artist": "Hank Mobley",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vibraphone [Vibes]",
+          "name": "Milt Jackson",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:31+00:00",
+      "number": 1544,
+      "release_id": 3113699,
+      "retrieved_at": "2026-12-04T10:03:31+00:00",
+      "source_url": "https://www.discogs.com/release/3113699",
+      "title": "Hank Mobley And His All Stars",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Reunion"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Ultramarine"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Don't Walk"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Lower Stratosphere"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Mobley's Musings"
+        }
+      ]
+    },
+    {
+      "artist": "Lou Donaldson Quintet",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Peck Morrison",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Herman Foster",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:34+00:00",
+      "number": 1545,
+      "release_id": 3957365,
+      "retrieved_at": "2026-12-04T10:03:34+00:00",
+      "source_url": "https://www.discogs.com/release/3957365",
+      "title": "Wailing With Lou",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Caravan"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Old Folks"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "That Good Old Feeling"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Move It"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "There Is No Greater Love"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "L. D. Blues"
+        }
+      ]
+    },
+    {
+      "artist": "Thad Jones",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Gigi Gryce",
+          "tracks": "A1 to B2"
+        },
+        {
+          "instrument": "Bass",
+          "name": "George Duvivier",
+          "tracks": "A1 to B2"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Percy Heath",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Elvin Jones",
+          "tracks": "A1 to B2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Max Roach",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Barry Harris (2)",
+          "tracks": "B3"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tommy Flanagan",
+          "tracks": "A1 to B2"
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Benny Powell",
+          "tracks": "A1 to B2"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Thad Jones",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:38+00:00",
+      "number": 1546,
+      "release_id": 3366354,
+      "retrieved_at": "2026-12-04T10:03:38+00:00",
+      "source_url": "https://www.discogs.com/release/3366354",
+      "title": "The Magnificent Thad Jones Volume 3",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Slipped Again"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Ill Wind"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Thadrack"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Let's"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "I've Got A Crush On You"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A1, B"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:41+00:00",
+      "number": 1547,
+      "release_id": 13453054,
+      "retrieved_at": "2026-12-04T10:03:41+00:00",
+      "source_url": "https://www.discogs.com/release/13453054",
+      "title": "A Date With Jimmy Smith, Vol. 1 ",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Falling In Love With Love"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "How High The Moon"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Funk's Oats"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:45+00:00",
+      "number": 1548,
+      "release_id": 4015912,
+      "retrieved_at": "2026-12-04T10:03:45+00:00",
+      "source_url": "https://www.discogs.com/release/4015912",
+      "title": "A Date With Jimmy Smith, Vol. 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "I Let A Song Go Out Of My Heart"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "I'm Getting Sentimental Over You"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Groovy Date"
+        }
+      ]
+    },
+    {
+      "artist": "Clifford Jordan / John Gilmore",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Curly Russell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Clifford Jordan",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "John Gilmore",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:48+00:00",
+      "number": 1549,
+      "release_id": 1597073,
+      "retrieved_at": "2026-12-04T10:03:48+00:00",
+      "source_url": "https://www.discogs.com/release/1597073",
+      "title": "Blowing In From Chicago",
+      "tracks": [
+        {
+          "duration": "5:34",
+          "position": "A1",
+          "title": "Status Quo"
+        },
+        {
+          "duration": "5:54",
+          "position": "A2",
+          "title": "Bo-Till"
+        },
+        {
+          "duration": "6:35",
+          "position": "A3",
+          "title": "Blue Lights"
+        },
+        {
+          "duration": "9:32",
+          "position": "B1",
+          "title": "Billie's Bounce"
+        },
+        {
+          "duration": "5:12",
+          "position": "B2",
+          "title": "Evil Eye"
+        },
+        {
+          "duration": "5:42",
+          "position": "B3",
+          "title": "Everywhere"
+        }
+      ]
+    },
+    {
+      "artist": "Hank Mobley",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Art Farmer",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:51+00:00",
+      "number": 1550,
+      "release_id": 4006252,
+      "retrieved_at": "2026-12-04T10:03:51+00:00",
+      "source_url": "https://www.discogs.com/release/4006252",
+      "title": "Quintet",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Funk In Deep In Freeze"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Wham And They're Off"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Fin De L'affaire"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Startin' From Scratch"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Stella-Wise"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Base On Balls"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": "A1, B1, B2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A2 to B2"
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": "A2 to B2"
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:55+00:00",
+      "number": 1551,
+      "release_id": 12495745,
+      "retrieved_at": "2026-12-04T10:03:55+00:00",
+      "source_url": "https://www.discogs.com/release/12495745",
+      "title": "Jimmy Smith At The Organ, Volume 1",
+      "tracks": [
+        {
+          "duration": "4:34",
+          "position": "A1",
+          "title": "Summertime"
+        },
+        {
+          "duration": "11:53",
+          "position": "A2",
+          "title": "There's A Small Hotel"
+        },
+        {
+          "duration": "10:30",
+          "position": "B1",
+          "title": "All Day Long"
+        },
+        {
+          "duration": "8:56",
+          "position": "B2",
+          "title": "Yardbird Suite"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "B1"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": "B2"
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": "B2"
+        }
+      ],
+      "expires_at": "2026-12-04T16:03:58+00:00",
+      "number": 1552,
+      "release_id": 13827404,
+      "retrieved_at": "2026-12-04T10:03:58+00:00",
+      "source_url": "https://www.discogs.com/release/13827404",
+      "title": "Jimmy Smith At The Organ (Volume 2)",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Plum Nellie"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Billie's Bounce"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "The Duel"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Buns A Plenty"
+        }
+      ]
+    },
+    {
+      "artist": "Art Blakey",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Wendell Marshall",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bongos",
+          "name": "Sabu Martinez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timbales",
+          "name": "Sabu Martinez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Carlos \"Patato\" Valdes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Jose Valiente",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Jo Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timpani",
+          "name": "Jo Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Specs Wright",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timpani",
+          "name": "Specs Wright",
+          "tracks": ""
+        },
+        {
+          "instrument": "Flute",
+          "name": "Herbie Mann",
+          "tracks": ""
+        },
+        {
+          "instrument": "Maracas",
+          "name": "Evilio Quintero",
+          "tracks": ""
+        },
+        {
+          "instrument": "Percussion [Tree Log]",
+          "name": "Evilio Quintero",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Ray Bryant",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timbales",
+          "name": "Ubaldo Nieto",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Sabu Martinez",
+          "tracks": "A1"
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Art Blakey",
+          "tracks": "B1"
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:02+00:00",
+      "number": 1554,
+      "release_id": 372767,
+      "retrieved_at": "2026-12-04T10:04:02+00:00",
+      "source_url": "https://www.discogs.com/release/372767",
+      "title": "Orgy In Rhythm (Volume One)",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Buhaina Chant"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Ya Ya"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Toffi"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Split Skins"
+        }
+      ]
+    },
+    {
+      "artist": "Art Blakey",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Wendell Marshall",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bongos",
+          "name": "Sabu Martinez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timbales",
+          "name": "Sabu Martinez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Carlos \"Patato\" Valdes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Jose Valiente",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Jo Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timpani",
+          "name": "Jo Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Specs Wright",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timpani",
+          "name": "Specs Wright",
+          "tracks": ""
+        },
+        {
+          "instrument": "Flute",
+          "name": "Herbie Mann",
+          "tracks": ""
+        },
+        {
+          "instrument": "Percussion [Cencerro]",
+          "name": "Evilio Quintero",
+          "tracks": ""
+        },
+        {
+          "instrument": "Maracas",
+          "name": "Evilio Quintero",
+          "tracks": ""
+        },
+        {
+          "instrument": "Percussion [Tree Log]",
+          "name": "Evilio Quintero",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Ray Bryant",
+          "tracks": ""
+        },
+        {
+          "instrument": "Timbales",
+          "name": "Ubaldo Nieto",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Sabu Martinez",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Sabu Martinez",
+          "tracks": "B1"
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:05+00:00",
+      "number": 1555,
+      "release_id": 25688596,
+      "retrieved_at": "2026-12-04T10:04:05+00:00",
+      "source_url": "https://www.discogs.com/release/25688596",
+      "title": "Orgy In Rhythm - Volume Two",
+      "tracks": [
+        {
+          "duration": "6:49",
+          "position": "A1",
+          "title": "Amuck"
+        },
+        {
+          "duration": "6:56",
+          "position": "A2",
+          "title": "Elephant Walk"
+        },
+        {
+          "duration": "5:43",
+          "position": "B1",
+          "title": "Come Out And Meet Me Tonight"
+        },
+        {
+          "duration": "9:46",
+          "position": "B2",
+          "title": "Abdallah's Delight"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": "B2"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": "A1 to B1, B3"
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:08+00:00",
+      "number": 1556,
+      "release_id": 3708067,
+      "retrieved_at": "2026-12-04T10:04:08+00:00",
+      "source_url": "https://www.discogs.com/release/3708067",
+      "title": "The Sounds Of Jimmy Smith",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "There Will Never Be Another You"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "The Fight"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Blue Moon"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "All The Things You Are"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Zing Went The Strings Of My Heart"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Somebody Loves Me"
+        }
+      ]
+    },
+    {
+      "artist": "Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Gigi Gryce",
+          "tracks": ""
+        },
+        {
+          "instrument": "Flute",
+          "name": "Gigi Gryce",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Charlie Persip",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Wynton Kelly",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Benny Golson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:12+00:00",
+      "number": 1557,
+      "release_id": 4005139,
+      "retrieved_at": "2026-12-04T10:04:12+00:00",
+      "source_url": "https://www.discogs.com/release/4005139",
+      "title": "Vol. 3",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Hasaan's Dream"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Domingo"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "I Remember Clifford"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Mesabi Chant"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Tip-Toeing"
+        }
+      ]
+    },
+    {
+      "artist": "Sonny Rollins",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Thelonious Monk",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Sonny Rollins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "J.J. Johnson",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:15+00:00",
+      "number": 1558,
+      "release_id": 13299793,
+      "retrieved_at": "2026-12-04T10:04:15+00:00",
+      "source_url": "https://www.discogs.com/release/13299793",
+      "title": "Sonny Rollins Vol. 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Why Don't I"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Wail March"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Misterioso"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Reflections"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "You Stepped Out Of A Dream"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Poor Butterfly"
+        }
+      ]
+    },
+    {
+      "artist": "Johnny Griffin",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Wynton Kelly",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "John Coltrane",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Johnny Griffin",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:19+00:00",
+      "number": 1559,
+      "release_id": 3382315,
+      "retrieved_at": "2026-12-04T10:04:19+00:00",
+      "source_url": "https://www.discogs.com/release/3382315",
+      "title": "A Blowing Session",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "The Way You Look Tonight"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Ball Bearing"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "All The Things You Are"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Smoke Stack"
+        }
+      ]
+    },
+    {
+      "artist": "Hank Mobley Sextet",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "John Jenkins (2)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Wilbur Ware",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bobby Timmons",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:22+00:00",
+      "number": 1560,
+      "release_id": 4006270,
+      "retrieved_at": "2026-12-04T10:04:22+00:00",
+      "source_url": "https://www.discogs.com/release/4006270",
+      "title": "Hank",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Fit For A Hanker"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Hi Groove, Low Feed-Back"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Easy To Love"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Time After Time"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Dance Of The Infidels"
+        }
+      ]
+    },
+    {
+      "artist": "Sabu Martinez",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Evaristo Baro",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Israel Moises Travieso",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Ray Romero",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Sabu Martinez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bongos",
+          "name": "Sabu Martinez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Sabu Martinez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Arsenio Rodriguez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Arsenio Rodriguez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Arsenio Rodriguez",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Raul Travieso",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Raul Travieso",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Sarah Baro",
+          "tracks": ""
+        },
+        {
+          "instrument": "Vocals",
+          "name": "Willie Capo",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:25+00:00",
+      "number": 1561,
+      "release_id": 11651318,
+      "retrieved_at": "2026-12-04T10:04:25+00:00",
+      "source_url": "https://www.discogs.com/release/11651318",
+      "title": "Palo Congo",
+      "tracks": [
+        {
+          "duration": "5:38",
+          "position": "A1",
+          "title": "El Cumbanchero"
+        },
+        {
+          "duration": "6:06",
+          "position": "A2",
+          "title": "Billumba-Palo Congo"
+        },
+        {
+          "duration": "4:02",
+          "position": "A3",
+          "title": "Choferito-Plena"
+        },
+        {
+          "duration": "4:22",
+          "position": "A4",
+          "title": "Asabache"
+        },
+        {
+          "duration": "5:55",
+          "position": "B1",
+          "title": "Simba"
+        },
+        {
+          "duration": "4:39",
+          "position": "B2",
+          "title": "Rhapsodia Del Maravilloso"
+        },
+        {
+          "duration": "4:28",
+          "position": "B3",
+          "title": "Aggo Elegua"
+        },
+        {
+          "duration": "5:19",
+          "position": "B4",
+          "title": "Tribilin Cantore"
+        }
+      ]
+    },
+    {
+      "artist": "The Horace Silver Quintet",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Teddy Kotick",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Louis Hayes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Art Farmer",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:29+00:00",
+      "number": 1562,
+      "release_id": 8476532,
+      "retrieved_at": "2026-12-04T10:04:29+00:00",
+      "source_url": "https://www.discogs.com/release/8476532",
+      "title": "The Stylings Of Silver",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "No Smokin'"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "The Back Beat"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Soulville"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Home Cookin'"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Metamorphosis"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "My One And Only Love"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:32+00:00",
+      "number": 1563,
+      "release_id": 2885130,
+      "retrieved_at": "2026-12-04T10:04:32+00:00",
+      "source_url": "https://www.discogs.com/release/2885130",
+      "title": "Plays Pretty Just For You",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "The Nearness Of You"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "The Jitterbug Waltz"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "East Of The Sun"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Autumn In New York"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Penthouse Serenade"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "The Very Thought Of You"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "I Can't Get Started"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Old Devil Moon"
+        }
+      ]
+    },
+    {
+      "artist": "Paul Chambers Quintet / Donald Byrd / Clifford Jordan / Tommy Flanagan / Elvin Jones",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Elvin Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tommy Flanagan",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Clifford Jordan",
+          "tracks": "A1 and A2, B1 to B3"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": "A1 and A2, B1 to B3"
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:35+00:00",
+      "number": 1564,
+      "release_id": 1993635,
+      "retrieved_at": "2026-12-04T10:04:35+00:00",
+      "source_url": "https://www.discogs.com/release/1993635",
+      "title": "Paul Chambers Quintet",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Minor Run-Down"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "The Hand Of Love"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Softly As The Morning Sunrise"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Four Strings"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "What's New"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Beauteous"
+        }
+      ]
+    },
+    {
+      "artist": "Clifford Jordan",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "John Jenkins (2)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Ray Bryant",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Clifford Jordan",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:39+00:00",
+      "number": 1565,
+      "release_id": 3363947,
+      "retrieved_at": "2026-12-04T10:04:39+00:00",
+      "source_url": "https://www.discogs.com/release/3363947",
+      "title": "Cliff Jordan",
+      "tracks": [
+        {
+          "duration": "11:43",
+          "position": "A1",
+          "title": "Not Guilty"
+        },
+        {
+          "duration": "8:18",
+          "position": "A2",
+          "title": "St. John"
+        },
+        {
+          "duration": "9:38",
+          "position": "B1",
+          "title": "Blue Shoes"
+        },
+        {
+          "duration": "6:59",
+          "position": "B2",
+          "title": "Beyond The Blue Horizon"
+        },
+        {
+          "duration": "3:55",
+          "position": "B3",
+          "title": "Ju-Ba"
+        }
+      ]
+    },
+    {
+      "artist": "Lou Donaldson Quintet",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Peck Morrison",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Ray Barretto",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Dave Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Herman Foster",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:42+00:00",
+      "number": 1566,
+      "release_id": 4002436,
+      "retrieved_at": "2026-12-04T10:04:42+00:00",
+      "source_url": "https://www.discogs.com/release/4002436",
+      "title": "Swing And Soul",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Dorothy"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "I Won't Cry Anymore"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Herman's Mambo"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Peck Time"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "There Will Never Be Another You"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Groove Junction"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Grits And Gravy"
+        }
+      ]
+    },
+    {
+      "artist": "Curtis Fuller",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bobby Timmons",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:46+00:00",
+      "number": 1567,
+      "release_id": 3366178,
+      "retrieved_at": "2026-12-04T10:04:46+00:00",
+      "source_url": "https://www.discogs.com/release/3366178",
+      "title": "The Opener",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "A Lovely Way To Spend An Evening"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Hugore"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Oscalypso"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Here's To My Lady"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Lizzy's Bounce"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Soon"
+        }
+      ]
+    },
+    {
+      "artist": "Hank Mobley",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Curtis Porter",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Curtis Porter",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Bill Hardman",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:49+00:00",
+      "number": 1568,
+      "release_id": 11817663,
+      "retrieved_at": "2026-12-04T10:04:49+00:00",
+      "source_url": "https://www.discogs.com/release/11817663",
+      "title": "Hank Mobley",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Mighty Moe And Joe"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Falling In Love With Love"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Bags' Groove"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Double Exposure"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "News"
+        }
+      ]
+    },
+    {
+      "artist": "Paul Chambers Quartet",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Hank Jones",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:52+00:00",
+      "number": 1569,
+      "release_id": 2575964,
+      "retrieved_at": "2026-12-04T10:04:52+00:00",
+      "source_url": "https://www.discogs.com/release/2575964",
+      "title": "Bass On Top",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Yesterdays"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "You'd Be So Nice To Come Home To"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Chasin' The Bird"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Dear Old Stockholm"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "The Theme"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Confessin'"
+        }
+      ]
+    },
+    {
+      "artist": "Sonny Clark",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Wilbur Ware",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Louis Hayes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Art Farmer",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:56+00:00",
+      "number": 1570,
+      "release_id": 3366250,
+      "retrieved_at": "2026-12-04T10:04:56+00:00",
+      "source_url": "https://www.discogs.com/release/3366250",
+      "title": "Dial \"S\" For Sonny",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Dial \"S\" For Sonny"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Bootin' It"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "It Could Happen To You"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Sonny's Mood"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Shoutin' On A Riff"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Love Walked In"
+        }
+      ]
+    },
+    {
+      "artist": "Bud Powell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bud Powell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": "B1 to B3"
+        }
+      ],
+      "expires_at": "2026-12-04T16:04:59+00:00",
+      "number": 1571,
+      "release_id": 2936469,
+      "retrieved_at": "2026-12-04T10:04:59+00:00",
+      "source_url": "https://www.discogs.com/release/2936469",
+      "title": "The Amazing Bud Powell, Vol. 3 - Bud!",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Some Soul"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Blue Pearl"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Frantic Fancies"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Bud On Bach"
+        },
+        {
+          "duration": "",
+          "position": "A5",
+          "title": "Keepin' In The Groove"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Idaho"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Don't Blame Me"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Moose The Mooche"
+        }
+      ]
+    },
+    {
+      "artist": "Curtis Fuller",
+      "credits": [
+        {
+          "instrument": "Baritone Saxophone",
+          "name": "Tate Houston",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:02+00:00",
+      "number": 1572,
+      "release_id": 3366212,
+      "retrieved_at": "2026-12-04T10:05:02+00:00",
+      "source_url": "https://www.discogs.com/release/3366212",
+      "title": "Bone & Bari",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Algonquin"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Nita's Waltz"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Bone & Bari"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Heart And Soul"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Again"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Pickup"
+        }
+      ]
+    },
+    {
+      "artist": "John Jenkins (2) / Kenny Burrell",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "John Jenkins (2)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Dannie Richmond",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:06+00:00",
+      "number": 1573,
+      "release_id": 3318190,
+      "retrieved_at": "2026-12-04T10:05:06+00:00",
+      "source_url": "https://www.discogs.com/release/3318190",
+      "title": "John Jenkins With Kenny Burrell",
+      "tracks": [
+        {
+          "duration": "7:37",
+          "position": "A1",
+          "title": "From This Moment On"
+        },
+        {
+          "duration": "6:14",
+          "position": "A2",
+          "title": "Motif"
+        },
+        {
+          "duration": "6:10",
+          "position": "A3",
+          "title": "Everything I Have Is Yours"
+        },
+        {
+          "duration": "7:47",
+          "position": "B1",
+          "title": "Sharon"
+        },
+        {
+          "duration": "5:56",
+          "position": "B2",
+          "title": "Chalumeau"
+        },
+        {
+          "duration": "4:42",
+          "position": "B3",
+          "title": "Blues For Two"
+        }
+      ]
+    },
+    {
+      "artist": "Hank Mobley / Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Charlie Persip",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Wynton Kelly",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Hank Mobley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:09+00:00",
+      "number": 1574,
+      "release_id": 4005265,
+      "retrieved_at": "2026-12-04T10:05:09+00:00",
+      "source_url": "https://www.discogs.com/release/4005265",
+      "title": "Peckin' Time",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "High And Flighty"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Speak Low"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Peckin' Time"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Stretchin' Out"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Git-Go Blues"
+        }
+      ]
+    },
+    {
+      "artist": "Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Ray Bryant",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "George Coleman",
+          "tracks": ""
+        },
+        {
+          "instrument": "Alto Saxophone",
+          "name": "George Coleman",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:13+00:00",
+      "number": 1575,
+      "release_id": 3973427,
+      "retrieved_at": "2026-12-04T10:05:13+00:00",
+      "source_url": "https://www.discogs.com/release/3973427",
+      "title": "City Lights",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "City Lights"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Tempo De Waltz"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "You're Mine You"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Just By Myself"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Kin Folks"
+        }
+      ]
+    },
+    {
+      "artist": "Sonny Clark",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "John Coltrane",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:16+00:00",
+      "number": 1576,
+      "release_id": 2044787,
+      "retrieved_at": "2026-12-04T10:05:16+00:00",
+      "source_url": "https://www.discogs.com/release/2044787",
+      "title": "Sonny's Crib",
+      "tracks": [
+        {
+          "duration": "7:54",
+          "position": "A1",
+          "title": "With A Song In My Heart"
+        },
+        {
+          "duration": "6:50",
+          "position": "A2",
+          "title": "Speak Low"
+        },
+        {
+          "duration": "7:29",
+          "position": "A3",
+          "title": "Come Rain Or Come Shine"
+        },
+        {
+          "duration": "13:31",
+          "position": "B1",
+          "title": "Sonny's Crib"
+        },
+        {
+          "duration": "8:34",
+          "position": "B2",
+          "title": "News For Lulu"
+        }
+      ]
+    },
+    {
+      "artist": "John Coltrane",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Kenny Drew",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "John Coltrane",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:19+00:00",
+      "number": 1577,
+      "release_id": 11786823,
+      "retrieved_at": "2026-12-04T10:05:19+00:00",
+      "source_url": "https://www.discogs.com/release/11786823",
+      "title": "Blue Train",
+      "tracks": [
+        {
+          "duration": "10:40",
+          "position": "A1",
+          "title": "Blue Train"
+        },
+        {
+          "duration": "9:08",
+          "position": "A2",
+          "title": "Moment's Notice"
+        },
+        {
+          "duration": "7:12",
+          "position": "B1",
+          "title": "Locomotion"
+        },
+        {
+          "duration": "7:55",
+          "position": "B2",
+          "title": "I'm Old Fashioned"
+        },
+        {
+          "duration": "7:04",
+          "position": "B3",
+          "title": "Lazy Bird"
+        }
+      ]
+    },
+    {
+      "artist": "Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Baritone Saxophone",
+          "name": "Pepper Adams",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bobby Timmons",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:23+00:00",
+      "number": 1578,
+      "release_id": 4005237,
+      "retrieved_at": "2026-12-04T10:05:23+00:00",
+      "source_url": "https://www.discogs.com/release/4005237",
+      "title": "The Cooker",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "A Night In Tunisia"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Heavy Dipper"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Just One Of Those Things"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Lover Man"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "New-Ma"
+        }
+      ]
+    },
+    {
+      "artist": "Sonny Clark Trio",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:26+00:00",
+      "number": 1579,
+      "release_id": 3366290,
+      "retrieved_at": "2026-12-04T10:05:26+00:00",
+      "source_url": "https://www.discogs.com/release/3366290",
+      "title": "Sonny Clark Trio",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Be-Bop"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "I Didn't Know What Time It Was"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Two Bass Hit"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Tadd's Delight"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Softly As In A Morning Sunrise"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "I'll Remember April"
+        }
+      ]
+    },
+    {
+      "artist": "Johnny Griffin",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Kenny Dennis",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Johnny Griffin",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:30+00:00",
+      "number": 1580,
+      "release_id": 3042815,
+      "retrieved_at": "2026-12-04T10:05:30+00:00",
+      "source_url": "https://www.discogs.com/release/3042815",
+      "title": "The Congregation",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "The Congregation"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Latin Quarter"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "I'm Glad There Is You"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Main Spring"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "It's You Or No One"
+        }
+      ]
+    },
+    {
+      "artist": "Sonny Rollins",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Donald Bailey (3)",
+          "tracks": "B2"
+        },
+        {
+          "instrument": "Bass",
+          "name": "Wilbur Ware",
+          "tracks": "A1 to B1, B3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Elvin Jones",
+          "tracks": "A1 to B1, B3"
+        },
+        {
+          "instrument": "Drums",
+          "name": "Pete La Roca",
+          "tracks": "B2"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Sonny Rollins",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:33+00:00",
+      "number": 1581,
+      "release_id": 1878703,
+      "retrieved_at": "2026-12-04T10:05:33+00:00",
+      "source_url": "https://www.discogs.com/release/1878703",
+      "title": "A Night At The \"Village Vanguard\"",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Old Devil Moon"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Softly As In A Morning Sunrise"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Striver's Row"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Sonnymoon For Two"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "A Night In Tunisia"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "I Can't Get Started"
+        }
+      ]
+    },
+    {
+      "artist": "Clifford Jordan",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "George Tucker",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Louis Hayes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Clifford Jordan",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Art Farmer",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:36+00:00",
+      "number": 1582,
+      "release_id": 3363951,
+      "retrieved_at": "2026-12-04T10:05:36+00:00",
+      "source_url": "https://www.discogs.com/release/3363951",
+      "title": "Cliff Craft",
+      "tracks": [
+        {
+          "duration": "7:06",
+          "position": "A1",
+          "title": "Laconia"
+        },
+        {
+          "duration": "8:29",
+          "position": "A2",
+          "title": "Soul-Lo Blues"
+        },
+        {
+          "duration": "6:30",
+          "position": "A3",
+          "title": "Cliff Craft"
+        },
+        {
+          "duration": "7:34",
+          "position": "B1",
+          "title": "Confirmation"
+        },
+        {
+          "duration": "6:46",
+          "position": "B2",
+          "title": "Sophisticated Lady"
+        },
+        {
+          "duration": "7:03",
+          "position": "B3",
+          "title": "Anthropology"
+        }
+      ]
+    },
+    {
+      "artist": "Curtis Fuller",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "George Tucker",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Louis Hayes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Art Farmer",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:40+00:00",
+      "number": 1583,
+      "release_id": 1993567,
+      "retrieved_at": "2026-12-04T10:05:40+00:00",
+      "source_url": "https://www.discogs.com/release/1993567",
+      "title": "Volume 3",
+      "tracks": [
+        {
+          "duration": "6:21",
+          "position": "A1",
+          "title": "Little Messenger"
+        },
+        {
+          "duration": "6:13",
+          "position": "A2",
+          "title": "Quantrale"
+        },
+        {
+          "duration": "6:49",
+          "position": "A3",
+          "title": "Jeanie"
+        },
+        {
+          "duration": "6:59",
+          "position": "B1",
+          "title": "Carvon"
+        },
+        {
+          "duration": "6:33",
+          "position": "B2",
+          "title": "Two Quarters Of A Mile"
+        },
+        {
+          "duration": "6:54",
+          "position": "B3",
+          "title": "It's Too Late Now"
+        }
+      ]
+    },
+    {
+      "artist": "Louis Smith (2)",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Buckshot La Funke",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Duke Jordan",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Tommy Flanagan",
+          "tracks": "A3, B1, B3"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Louis Smith (2)",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:43+00:00",
+      "number": 1584,
+      "release_id": 2648928,
+      "retrieved_at": "2026-12-04T10:05:43+00:00",
+      "source_url": "https://www.discogs.com/release/2648928",
+      "title": "Here Comes Louis Smith",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Tribute To Brownie"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Brill's Blues"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Ande"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Star Dust"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "South Side"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Val's Blues"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:47+00:00",
+      "number": 1585,
+      "release_id": 1253370,
+      "retrieved_at": "2026-12-04T10:05:47+00:00",
+      "source_url": "https://www.discogs.com/release/1253370",
+      "title": "Groovin' At Smalls' Paradise (Volume 1)",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "After Hours"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "My Funny Valentine"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Slightly Monkish"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Laura"
+        }
+      ]
+    },
+    {
+      "artist": "Jimmy Smith",
+      "credits": [
+        {
+          "instrument": "Drums",
+          "name": "Donald Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Eddie McFadden",
+          "tracks": ""
+        },
+        {
+          "instrument": "Organ",
+          "name": "Jimmy Smith",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:50+00:00",
+      "number": 1586,
+      "release_id": 3402871,
+      "retrieved_at": "2026-12-04T10:05:50+00:00",
+      "source_url": "https://www.discogs.com/release/3402871",
+      "title": "Groovin' At Smalls' Paradise (Volume 2)",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Imagination"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Just Friends"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Lover Man"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Body And Soul"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Indiana"
+        }
+      ]
+    },
+    {
+      "artist": "Bennie Green",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "George Tucker",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Louis Hayes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Joe Knight (4)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Charlie Rouse",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Bennie Green",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:53+00:00",
+      "number": 1587,
+      "release_id": 3363522,
+      "retrieved_at": "2026-12-04T10:05:53+00:00",
+      "source_url": "https://www.discogs.com/release/3363522",
+      "title": "Back On The Scene",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "I Love You"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Melba's Mood"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Just Friends"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "You're Mine You"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Bennie Plays The Blues"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Green Street"
+        }
+      ]
+    },
+    {
+      "artist": "Sonny Clark",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Jackie McLean",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Art Farmer",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:05:57+00:00",
+      "number": 1588,
+      "release_id": 1445362,
+      "retrieved_at": "2026-12-04T10:05:57+00:00",
+      "source_url": "https://www.discogs.com/release/1445362",
+      "title": "Cool Struttin'",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Cool Struttin'"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Blue Minor"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Sippin' At Bells"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Deep Night"
+        }
+      ]
+    },
+    {
+      "artist": "The Horace Silver Quintet",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Teddy Kotick",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Louis Hayes",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Horace Silver",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Clifford Jordan",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Art Farmer",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:00+00:00",
+      "number": 1589,
+      "release_id": 2132346,
+      "retrieved_at": "2026-12-04T10:06:00+00:00",
+      "source_url": "https://www.discogs.com/release/2132346",
+      "title": "Further Explorations",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "The Outlaw"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Melancholy Mood"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Pyramid"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Moon Rays"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Safari"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Ill Wind"
+        }
+      ]
+    },
+    {
+      "artist": "Lee Morgan",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Doug Watkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Lee Morgan",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:04+00:00",
+      "number": 1590,
+      "release_id": 1048773,
+      "retrieved_at": "2026-12-04T10:06:04+00:00",
+      "source_url": "https://www.discogs.com/release/1048773",
+      "title": "Candy",
+      "tracks": [
+        {
+          "duration": "7:00",
+          "position": "A1",
+          "title": "Candy"
+        },
+        {
+          "duration": "5:35",
+          "position": "A2",
+          "title": "Since I Fell For You"
+        },
+        {
+          "duration": "5:00",
+          "position": "A3",
+          "title": "C.T.A."
+        },
+        {
+          "duration": "7:20",
+          "position": "B1",
+          "title": "All The Way"
+        },
+        {
+          "duration": "4:57",
+          "position": "B2",
+          "title": "Who Do You Love I Hope"
+        },
+        {
+          "duration": "6:10",
+          "position": "B3",
+          "title": "Personality"
+        }
+      ]
+    },
+    {
+      "artist": "Lou Donaldson",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "George Joyner",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Curtis Fuller",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Donald Byrd",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:07+00:00",
+      "number": 1591,
+      "release_id": 4002447,
+      "retrieved_at": "2026-12-04T10:06:07+00:00",
+      "source_url": "https://www.discogs.com/release/4002447",
+      "title": "Lou Takes Off",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Sputnik"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Dewey Square"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Strollin' In"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Groovin' High"
+        }
+      ]
+    },
+    {
+      "artist": "Lou Donaldson",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Lou Donaldson",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Peck Morrison",
+          "tracks": ""
+        },
+        {
+          "instrument": "Congas",
+          "name": "Ray Barretto",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Dave Bailey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Herman Foster",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:11+00:00",
+      "number": 1593,
+      "release_id": 1603928,
+      "retrieved_at": "2026-12-04T10:06:11+00:00",
+      "source_url": "https://www.discogs.com/release/1603928",
+      "title": "Blues Walk",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Blues Walk"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Move"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "The Masquerade Is Over"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Play Ray"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Autumn Nocturne"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Callin' All Cats"
+        }
+      ]
+    },
+    {
+      "artist": "Louis Smith (2)",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Paul Chambers (3)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Taylor",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Charlie Rouse",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Louis Smith (2)",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:14+00:00",
+      "number": 1594,
+      "release_id": 3382508,
+      "retrieved_at": "2026-12-04T10:06:14+00:00",
+      "source_url": "https://www.discogs.com/release/3382508",
+      "title": "Smithville",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Smithville"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Wetu"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Embraceable You"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "There Will Never Be Another You"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Later"
+        }
+      ]
+    },
+    {
+      "artist": "Cannonball Adderley",
+      "credits": [
+        {
+          "instrument": "Alto Saxophone",
+          "name": "Cannonball Adderley",
+          "tracks": ""
+        },
+        {
+          "instrument": "Bass",
+          "name": "Sam Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Hank Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Miles Davis",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:18+00:00",
+      "number": 1595,
+      "release_id": 982633,
+      "retrieved_at": "2026-12-04T10:06:18+00:00",
+      "source_url": "https://www.discogs.com/release/982633",
+      "title": "Somethin' Else",
+      "tracks": [
+        {
+          "duration": "10:58",
+          "position": "A1",
+          "title": "Autumn Leaves"
+        },
+        {
+          "duration": "7:03",
+          "position": "A2",
+          "title": "Love For Sale"
+        },
+        {
+          "duration": "8:12",
+          "position": "B1",
+          "title": "Somethin' Else"
+        },
+        {
+          "duration": "8:21",
+          "position": "B2",
+          "title": "One For Daddy-O"
+        },
+        {
+          "duration": "4:04",
+          "position": "B3",
+          "title": "Dancing In The Dark"
+        }
+      ]
+    },
+    {
+      "artist": "Kenny Burrell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Sam Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bobby Timmons",
+          "tracks": "B1, B2"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Duke Jordan",
+          "tracks": "A1, A2"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Junior Cook",
+          "tracks": "A1, A2, B2"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Tina Brooks",
+          "tracks": "A1, A2, B2"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Louis Smith (2)",
+          "tracks": "A1, A2, B2"
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:21+00:00",
+      "number": 1596,
+      "release_id": 3386990,
+      "retrieved_at": "2026-12-04T10:06:21+00:00",
+      "source_url": "https://www.discogs.com/release/3386990",
+      "title": "Blue Lights, Volume 1",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Yes Baby"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Scotch Blues"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Autumn In New York"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Caravan"
+        }
+      ]
+    },
+    {
+      "artist": "Kenny Burrell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Sam Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Art Blakey",
+          "tracks": ""
+        },
+        {
+          "instrument": "Guitar",
+          "name": "Kenny Burrell",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bobby Timmons",
+          "tracks": "A1, B1"
+        },
+        {
+          "instrument": "Piano",
+          "name": "Duke Jordan",
+          "tracks": "A2"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Junior Cook",
+          "tracks": "A1, B1, B2"
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Tina Brooks",
+          "tracks": "A1, B1"
+        },
+        {
+          "instrument": "Trumpet",
+          "name": "Louis Smith (2)",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:25+00:00",
+      "number": 1597,
+      "release_id": 11191999,
+      "retrieved_at": "2026-12-04T10:06:25+00:00",
+      "source_url": "https://www.discogs.com/release/11191999",
+      "title": "Blue Lights, Vol. 2",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Rock Salt"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "The Man I Love"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Chuckin'"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Phinupi"
+        }
+      ]
+    },
+    {
+      "artist": "Bud Powell",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Sam Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "\"Philly\" Joe Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Bud Powell",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:28+00:00",
+      "number": 1598,
+      "release_id": 3388029,
+      "retrieved_at": "2026-12-04T10:06:28+00:00",
+      "source_url": "https://www.discogs.com/release/3388029",
+      "title": "The Amazing Bud Powell, Vol. 4 - Time Waits",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Buster Rides Again"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Sub City"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Time Waits"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Marmalade"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Monopoly"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "John's Abbey"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Dry Soul"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "Sub City (Alternate Master)"
+        }
+      ]
+    },
+    {
+      "artist": "Bennie Green",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Ike Isaacs (2)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Elvin Jones",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Sonny Clark",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Billy Root",
+          "tracks": ""
+        },
+        {
+          "instrument": "Tenor Saxophone",
+          "name": "Jug (8)",
+          "tracks": ""
+        },
+        {
+          "instrument": "Trombone",
+          "name": "Bennie Green",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:31+00:00",
+      "number": 1599,
+      "release_id": 3363508,
+      "retrieved_at": "2026-12-04T10:06:31+00:00",
+      "source_url": "https://www.discogs.com/release/3363508",
+      "title": "Soul Stirrin'",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Soul Stirrin'"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "We Wanna Cook"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "That's All"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "Lullaby Of The Doomed"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "B.G. Mambo"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Black Pearl"
+        }
+      ]
+    },
+    {
+      "artist": "The Three Sounds",
+      "credits": [
+        {
+          "instrument": "Bass",
+          "name": "Andrew Simpkins",
+          "tracks": ""
+        },
+        {
+          "instrument": "Drums",
+          "name": "Bill Dowdy",
+          "tracks": ""
+        },
+        {
+          "instrument": "Piano",
+          "name": "Gene Harris",
+          "tracks": ""
+        }
+      ],
+      "expires_at": "2026-12-04T16:06:35+00:00",
+      "number": 1600,
+      "release_id": 1122331,
+      "retrieved_at": "2026-12-04T10:06:35+00:00",
+      "source_url": "https://www.discogs.com/release/1122331",
+      "title": "The 3 Sounds",
+      "tracks": [
+        {
+          "duration": "",
+          "position": "A1",
+          "title": "Tenderly"
+        },
+        {
+          "duration": "",
+          "position": "A2",
+          "title": "Willow Weep For Me"
+        },
+        {
+          "duration": "",
+          "position": "A3",
+          "title": "Both Sides"
+        },
+        {
+          "duration": "",
+          "position": "A4",
+          "title": "Blue Bells"
+        },
+        {
+          "duration": "",
+          "position": "B1",
+          "title": "It's Nice"
+        },
+        {
+          "duration": "",
+          "position": "B2",
+          "title": "Goin' Home"
+        },
+        {
+          "duration": "",
+          "position": "B3",
+          "title": "Would'n You"
+        },
+        {
+          "duration": "",
+          "position": "B4",
+          "title": "O Sole Mio"
+        }
+      ]
+    }
+  ],
   "schema": "original-lp-v1"
 }
