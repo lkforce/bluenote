@@ -28,7 +28,7 @@ def snapshot(master,release,retrieved_at):
     if len(notes)>1000:notes=notes[:1000]+' … (원문에서 계속)'
     stamp=datetime.fromisoformat(retrieved_at)
     return {'schema':SCHEMA,'master_id':mid,'release_id':rid,'master_url':master_url,'release_url':release_url,
-        'retrieved_at':retrieved_at,'expires_at':(stamp+timedelta(hours=6)).isoformat(),
+        'retrieved_at':retrieved_at,'expires_at':None,
         'title':master.get('title',''),'artists':[a['name'] for a in master.get('artists',[]) if a.get('name')],
         'genres':master.get('genres',[]),'styles':master.get('styles',[]),'year':master.get('year') or None,
         'release_year':release.get('year') or None,'release_country':release.get('country') or None,
@@ -37,7 +37,9 @@ def snapshot(master,release,retrieved_at):
 
 def is_fresh(data,now=None):
     try:
-        start=datetime.fromisoformat(data['retrieved_at']);end=datetime.fromisoformat(data['expires_at'])
+        start=datetime.fromisoformat(data['retrieved_at'])
         now=now or datetime.now(timezone.utc)
+        if data['expires_at'] is None:return bool(data['schema']==SCHEMA and start.tzinfo and start<=now)
+        end=datetime.fromisoformat(data['expires_at'])
         return data['schema']==SCHEMA and start.tzinfo and start<=now<end and end-start==timedelta(hours=6)
     except (ValueError,KeyError,TypeError):return False

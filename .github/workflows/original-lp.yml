@@ -1,7 +1,5 @@
-name: Refresh original Blue Note LP metadata
+name: Manually update original Blue Note LP metadata
 on:
-  schedule:
-    - cron: '43 */3 * * *'
   workflow_dispatch:
     inputs:
       mode:

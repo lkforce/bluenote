@@ -1,7 +1,5 @@
-name: Refresh public Discogs metadata
+name: Manually update public Discogs metadata
 on:
-  schedule:
-    - cron: '17 */4 * * *'
   workflow_dispatch:
     inputs:
       scope:

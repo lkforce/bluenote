@@ -43,7 +43,7 @@ def metadata(number,release,expected_id,stamp):
     start=datetime.fromisoformat(stamp)
     return {'number':number,'release_id':expected_id,'source_url':f'https://www.discogs.com/release/{expected_id}',
         'title':text(release['title']),'artist':text(' / '.join(dict.fromkeys(p['name'] for p in release.get('artists',[])))),
-        'credits':credits,'tracks':tracks,'retrieved_at':stamp,'expires_at':(start+timedelta(hours=6)).isoformat()}
+        'credits':credits,'tracks':tracks,'retrieved_at':stamp,'expires_at':None}
 def validate(doc,mapping):
     validate_map(mapping)
     if set(doc)!={'schema','albums'} or doc['schema']!='original-lp-v1':raise ValueError('original LP data schema')
@@ -53,8 +53,11 @@ def validate(doc,mapping):
         n=row['number'];rid=row['release_id']
         if n in seen or n not in expected or expected[n]!=rid or row['source_url']!=f'https://www.discogs.com/release/{rid}':raise ValueError('original LP source mapping')
         seen.add(n);text(row['title']);text(row['artist'])
-        a=datetime.fromisoformat(row['retrieved_at']);b=datetime.fromisoformat(row['expires_at'])
-        if not a.tzinfo or not b.tzinfo or b-a!=timedelta(hours=6):raise ValueError('original LP freshness')
+        a=datetime.fromisoformat(row['retrieved_at'])
+        if not a.tzinfo:raise ValueError('original LP retrieval date')
+        if row['expires_at'] is not None:
+            b=datetime.fromisoformat(row['expires_at'])
+            if not b.tzinfo or b-a!=timedelta(hours=6):raise ValueError('original LP legacy freshness')
         for t in row['tracks']:
             if set(t)!={'position','title','duration'} or not re.fullmatch(r'[AB](?:[1-9][0-9]*[a-z]?(?:\.[1-9][0-9]*)?)?',t['position']):raise ValueError('original LP tracks')
             text(t['title']);text(t['duration'],True)

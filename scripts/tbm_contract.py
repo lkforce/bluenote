@@ -24,7 +24,7 @@ def metadata(number,release,stamp):
         if t.get('type_')!='track' or not re.fullmatch('[AB][1-9][0-9]*',t['position']):raise ValueError('TBM LP track positions required')
         tracks.append({'position':t['position'],'title':text(t['title'].split(' = ')[0]),'duration':t.get('duration','')})
     start=datetime.fromisoformat(stamp)
-    return {'title':title,'artist':' / '.join(artists),'tracks':tracks,'retrieved_at':stamp,'expires_at':(start+timedelta(hours=6)).isoformat()}
+    return {'title':title,'artist':' / '.join(artists),'tracks':tracks,'retrieved_at':stamp,'expires_at':None}
 
 def validate(doc):
     if set(doc)!={'schema','albums'} or doc['schema']!='tbm-public-v1' or type(doc['albums']) is not list:raise ValueError('TBM public schema')
@@ -35,8 +35,11 @@ def validate(doc):
         m=row['metadata']
         if set(m)!={'title','artist','tracks','retrieved_at','expires_at'}:raise ValueError('TBM metadata fields')
         text(m['title']);text(m['artist'])
-        start=datetime.fromisoformat(m['retrieved_at']);end=datetime.fromisoformat(m['expires_at'])
-        if not start.tzinfo or not end.tzinfo or end-start!=timedelta(hours=6):raise ValueError('TBM freshness window')
+        start=datetime.fromisoformat(m['retrieved_at'])
+        if not start.tzinfo:raise ValueError('TBM retrieval date')
+        if m['expires_at'] is not None:
+            end=datetime.fromisoformat(m['expires_at'])
+            if not end.tzinfo or end-start!=timedelta(hours=6):raise ValueError('TBM legacy freshness window')
         if not 1<=len(m['tracks'])<=20:raise ValueError('TBM tracks')
         positions=[]
         for t in m['tracks']:
