@@ -342,6 +342,55 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "불운한 피아니스트 허비 니콜스가 Blue Note 레이블에서 남긴 유일한 12인치 앨범으로 니콜스의 재능이 돋보이는 앨범이다. 니콜스의 매력은 독창적인 연주 스타일과 비범한 상상력을 통한 자유로운 작곡 능력에 있다. 니콜스는 딕시랜드적인 요소와 스윙, 인디언 음악을 섞어 놓은 듯한 분위기의 음악을 연주하기도 했으나 Blue Note에서 남긴 연주는 Bop 스타일의 음악이다. 마치 퍼커션을 연주하는 듯한 강렬한 건반 터치가 돋보이는 The Gig, 리듬 섹션의 풍부한 스윙감과 어우러지는 육중한 피아노 연주가 인상적인 Chit-Chatting, 빌리 홀리데이가 듣고 너무나 사랑스러워 가사를 붙이게 된 The Lady Sings The Blues 등 1곡을 제외하고는 니콜스의 작품으로 가득하다. 연주나 작곡 등 모든 면에서 천재적인 연주자였지만 63년 백혈병으로 세상을 떠났다. 그의 음악을 들을 때마다 언제나 아쉬움이 남는다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1519",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1519"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-08",
           "content_kind": "fact",
           "source_keys": [

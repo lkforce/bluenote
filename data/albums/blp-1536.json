@@ -338,6 +338,55 @@
       "links": {
         "album_key": "blp-1536"
       }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "그다지 흔치 않은 백인 하드 밥 연주자 제이 알 몬트로즈의 유일한 Blue Note에서의 리더작이다. 그는 56년 1월 찰스 밍거스의 대표작 가운데 하나인 Pithecanthropus Erectus 앨범에 참여하기도 했던 실력 있는 연주자다. 몬트로즈와 설리반의 진지한 유니즌으로 시작되는 Wee-Jay는 리듬 섹션의 시원스러운 연주 위를 자로 잰 듯 정확한 페이스로 연주하는 몬트로즈의 연주가 뛰어난 곡이다. 즐거운 멜로디 라인이 약간 빠른 템포로 진행되는 Bobbie Pin에서는 설리반의 매끄러운 트럼펫 솔로와 그 뒤를 잇는 윌버 웨어의 기타 연주를 연상시키는 멋진 베이스 솔로가 이어진다. 적재적소에 각 악기를 배치한 몬트로즈의 뛰어난 편곡이 돋보인다. Marc V는 필리 조 존스의 탁월한 연주가 돋보이는 곡이다. 다양한 패턴을 통한 명쾌한 리듬 연주가 일품이다. 누구랄 것도 없이 모든 연주자들의 균형감 넘치는 연주가 좋은 어울림을 만든 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1536",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1536"
+      }
     }
   ],
   "root_key": "blp-1536",

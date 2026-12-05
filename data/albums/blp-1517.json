@@ -342,6 +342,55 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "바리톤 색소폰 연주자인 길 멜은 Blue Note 레코드의 커버 디자이너이기도 한 연주자다. 미술과 음악에 대한 재능은 그를 미술가이자 음악가로 성장하게 했고 19세에 Blue Note 레이블과 계약을 하게 된다. Blue Note의 10인치 LP 시리즈인 5000번대 커버 디자이너로 형이상학적인 디자인을 선보인 그는 미술 실력 못지않은 음악적 재능을 이 앨범에서 드러내고 있다. 첫 곡 The Set Break에서 들려주는 멜의 연주는 적극적이고 매우 대담한 인상의 연주를 전개한다. 페티포드의 베이스와 티그팬의 드럼이 만들어 내는 매력적인 스윙감이 돋보이는 The Arab Barber Blues, 완벽한 편곡을 통한 각 악기들의 절묘한 조화가 인상적인 Moonlight In Vermont 등 앨범 전체에 밝고 역동적인 음악이 담긴 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1517",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1517"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-07",
           "content_kind": "fact",
           "source_keys": [

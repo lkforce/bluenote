@@ -701,6 +701,104 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "루이스 스미스는 우리나라엔 아주 생소한 연주자다. 스미스의 첫 번째 리더작인 이 앨범은 Blue Note의 다른 트럼펫 연주자들과 비교해도 결코 뒤지지 않는 연주가 담겨 있다. 자신에게 많은 영향을 주었던 클리포드 브라운에게 헌정하는 Tribute To Brownie는 스미스의 완벽한 연주력이 담긴 곡이다. 함께한 벅샷 라 펑크라는 별명의 케논볼 어덜리의 불 뿜는 듯한 연주도 무척 강한 인상을 남긴다. 잘 알려진 스탠더드 Star Dust에서 펼쳐지는 스미스의 솔로는 오래도록 기억에서 지워지지 않을 만큼 빼어난 연주를 들려준다. 플라나간과 왓킨스, 테일러로 이어지는 리듬 섹션의 서포트 역시 중요하다. 이 앨범은 Transition이라는 레이블에서 녹음된 것을 Blue Note에서 사 온 앨범이다. 한 가지 아쉬운 점은 뛰어난 실력을 지녔음에도 리 모건이나 프레디 허바드의 음악에만 관심을 가지는 사람들에게 스미스의 진가가 알려지지 않았다는 점이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1584",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1584"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "케논볼 어덜리가 참여했던 루이스 스미스의 첫 앨범은 Transition 레이블의 녹음을 Blue Note에서 사들여서 발표한 앨범이었다. 스미스의 뛰어난 연주는 알프레드 라이온이 본 앨범 제작에 참여하라고 그에게 요청하게 만들었다. 타이틀곡 Smithville에서는 스미스의 아름다운 음색을 통한 블루지한 연주가 일품이다. 그 사이를 비집고 들어오는 소니 클락의 연주는 주목할만하다. Wetu에서 펼쳐지는 연주자들의 치열한 연주 대결은 한 치의 오차도 없이 정확하게 펼쳐진다. Embraceable You에서 들려주는 스미스의 트럼펫 음색은 패츠 나바로나 클리포드 브라운의 것과 비교해 훨씬 부드럽고 따스함이 넘친다. 스미스는 58년까지 활동하다가 원래 자신의 직업이던 음악 교사로 돌아가 재즈계를 떠났다. 그로부터 20년 후 Steeple Chase 레이블에서 발표한 앨범에서 변함없이 아름다운 음색을 들려주었다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1594",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1594"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-08",
           "content_kind": "fact",
           "source_keys": [

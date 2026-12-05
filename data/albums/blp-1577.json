@@ -342,6 +342,55 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "1957년은 콜트레인이 아주 크게 성장한 한 해였다. 전년까지 보여주었던 불안정한 면이 모두 사라지고 테크닉, 음정, 음악성 등 모든 면이 비약적으로 향상되어 몽크의 여러 작품에서 협연을 통해 확고한 지위를 쌓았다. 이 앨범은 음악적으로 급상승 중이었던 콜트레인의 하드 밥 연주자로서 그리고 그가 탐구하고 추구했던 혁신적인 사운드들 예를 들면 코드 체인지와 같은 것들을 절묘하게 조화시킴으로써 전형적인 하드 밥 사운드를 만들어 낸다. 3대의 관악기가 펼쳐 내는 웅장한 멜로디의 타이틀곡 Blue Train에서 콜트레인은 따스하면서도 남성다운 강한 테너 톤으로 경이로운 즉흥연주를 펼친다. 이어지는 리 모건의 연주는 당시 19세의 나이라는 것이 믿기지 않을 정도로 강렬하고 정확한 연주를 들려준다. 자연스럽고 따스한 멜로디 라인이 일품인 Moment's Notice에서는 드류-챔버스-존스로 이어지는 리듬 섹션의 완벽한 리듬감과 꼬리를 물고 질주하는 3대의 관악기 연주가 환상적으로 펼쳐진다. 재즈 역사상 최고 드러머 가운데 한 명인 존스의 화려한 드러밍으로 시작되는 Locomotion은 스피디한 리듬감 위를 질주하는 연주자들의 경쟁적인 연주가 압권이다.\n다이내믹하고 스피디한 연주는 충격적이다. 유일한 발라드 곡 I'm Old Fashioned는 열정적인 콜트레인이 발라드의 명수라는 것을 입증하는 곡이다. 이 앨범은 콜트레인이 같은 해에 발표했던 어느 앨범보다도 치밀하고 화려하며 강한 구속력을 지닌 연주를 담고 있는 그의 초기 음악을 대표하는 걸작이다. 덧붙여 루디 반 겔더의 탁월한 레코딩은 콜트레인의 굵은 테너 톤이 돋보이게 했으며, 참여한 리 모건과 케니 드류 등 사이드맨들의 뛰어난 연주 또한 콜트레인을 한층 돋보이게 하고 있다. 10여 년이 조금 넘는 그다지 길지 않은 활동 기간 동안 하드 밥에서 아방가르드에 이르기까지 다양한 스타일에서 콜트레인이 남긴 영향은 지대했고 오늘날 대부분의 연주자에게서 그 영향을 찾아볼 수 있다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1577",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1577"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-07",
           "content_kind": "fact",
           "source_keys": [

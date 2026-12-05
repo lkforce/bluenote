@@ -1842,6 +1842,300 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Blue Note를 대표하는 행크 모블리의 두 번째 앨범으로 12인치 LP로는 첫 번째 앨범이다. 이 앨범에는 전형적인 Blue Note 사운드를 연주하는 연주자들의 연주가 담겨 있다. 남성다운 강렬한 인트로가 인상적인 Touch And Go는 행크 모블리와 도널드 버드, 그리고 리 모건 등 세 대의 관악기가 웅장한 하모니를 뽑아낸다. 호레이스 실버를 중심으로 한 리듬 섹션의 연주는 스케일이 좀 떨어지는 드러머 찰리 퍼쉽의 연주가 조금 아쉽기는 하지만 전형적인 하드 밥 스타일을 그대로 표현하고 있다. 앨범의 대미는 Mobleymania라는 곡으로 관악기 연주자들의 담백한 솔로 연주가 멋들어지게 이어진다. 눈부시게 성장해 가는 모건의 모습과 재즈 메신저스를 떠난 실버의 여유로운 연주가 느껴지는 이 앨범은 모블리의 테너와 트럼펫 사운드가 가장 잘 어울리는 모블리의 대표적인 Hard Bop 앨범 가운데 하나다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1540",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1540"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "행크 모블리가 Blue Note에서 발표했던 50년대 리더작들은 대부분 두 개 이상의 혼 악기가 사용된 세션이었으나 이 앨범만큼은 특이하게도 모블리만의 혼으로 진행된 세션이다. 잘 알려진 바와 같이 반년 전에 호레이스 실버는 아트 블레키와 재즈 메신저스의 리더 자리를 놓고 마찰을 벌였고 그 결과 모블리와 베이시스트 덕 왓킨스를 데리고 재즈 메신저스를 떠났다. 이 앨범은 그 이후 이들이 기적적으로 모여 연주한 세션이라는 점에서 의미가 깊다. 모블리와 밀트 잭슨의 절묘한 호흡의 유니즌으로 시작되는 Reunion, 치밀한 곡의 구성이 돋보이는 Ultramarine, 모블리와 연주자들의 서정성이 스며드는 듯한 Mobley's Musings 등 전체적으로 모블리의 느긋한 테너 연주가 주도하는 앨범이다. 분명 이 세션의 녹음이 성사된 배후에는 알프레드 라이온의 숨은 노력이 뒷받침되었을 것이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1544",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1544"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "50년대 행크 모블리와 재즈 메신저스의 관계는 참으로 미묘했다. 재즈 메신저스의 주도권을 놓고 호레이스 실버와 아트 블레키의 갈등으로 실버는 모블리와 덕 왓킨스를 데리고 떠나는 실리를 취했고 블레키는 재즈 메신저스라는 이름을 그대로 사용하는 명예를 취하며 재즈 메신저스는 양분되고 말았다. 그러나 BN 1544와 마찬가지로 이 앨범에는 양분되었던 재즈 메신저스가 존재하고 있다. 모블리와 파머의 절묘한 호흡의 앙상블이 화려한 리듬 섹션의 연주와 좋은 조화를 이루는 Funk In Deep Freeze, 블레키의 화려한 드러밍으로 시작되는 전형적인 Hard Bop 스타일의 Wham And They're Off에서 모블리는 빠르고 정확한 솔로 라인의 진행을 선보여 듣는 이로 하여금 혀를 내두르게 한다. 오리지널 재즈 메신저스의 연주로 착각될 만큼 완성도 높은 연주는 재즈 메신저스의 양분이 더욱 아쉽게 느껴지게 만든다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1550",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1550"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "행크 모블리의 Blue Note에서의 다섯 번째 리더작으로 1500번대의 다른 앨범들에 비해 지명도가 낮은 편에 속하는 앨범이다. 그러나 세션에 참여한 연주자들의 면면을 보면 다른 앨범과 비교해도 우열을 가리기 힘든 작품이다. 탁월한 베이스와 드럼의 협연으로 시작되는 Hi Groove, Low Feed-Back에서는 리더인 모블리의 미끄러지듯 부드러운 솔로가 돋보인다. 모블리의 솔로를 뒷받침해 주는 리듬 섹션의 연주, 그 가운데서 존스의 드러밍이 가장 먼저 눈에 들어온다. 솔리스트들의 내면 가득한 정겨움이 돋보이는 발라드 곡 Time After Time, 재즈의 매력인 스윙감을 살리면서도 사랑스러운 분위기를 만들어 내는 연주자들의 역량이 탁월하다. 왜 이 앨범이 모블리의 다른 앨범들에 비해 상대적으로 지명도가 낮은지 이해가 가지 않을 정도로 음악적 완성도가 높은 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1560",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1560"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "그간 모블리가 발표했던 앨범들과는 어딘가 다른 분위기의 앨범이다. 이런 분위기를 만들어 내는 인물은 알토와 테너를 연주하고 있는 커티스 포터라는 연주자다. 디지 길레스피의 Tin Tin Deo라는 앨범에서 영감을 받은 포터의 작품인 Mighty Moe & Joe는 매우 강한 인상을 남기는 곡으로 솔리스트를 백업해 주는 나머지 연주자들의 호흡이 절묘하다. 경쾌한 클락의 피아노로 시작되는 Falling In Love With Love에서는 하드만의 가벼운 트럼펫 음색에 의한 멜로디가 아름답게 전개된다. 전체적으로 리더인 모블리를 뒷전으로 하고 연주에 임하는 커티스 포터의 연주가 돋보이며, 모블리와 포터 사이의 이런 갈등 관계(?)는 전혀 상관없다는 듯 자신의 길을 가는 하드만의 트럼펫 연주도 인상적이다. 리듬 섹션을 주도하는 피아니스트 소니 클락의 첫 번째 Blue Note에서의 연주이기도 하다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1568",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1568"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "'이 멤버들의 연주라면 결코 듣는 이를 실망시키지 않을 것이다'는 기대를 저버리지 않는 앨범이 바로 이 앨범이다. 모블리와 모건은 첫 곡 High And Flighty에서부터 하드한 스타일의 연주를 쏟아낸다. 특히 모블리와 이에 뒤질세라 격렬한 연주로 일관하는 모건의 연주는 압권이다. 솔리스트들의 솔로를 뒷받침해 주는 켈리의 깨끗한 반주 또한 놓치기 아깝다. 챔버스와 퍼쉽의 정확한 리듬 연주는 곡의 기본을 든든하게 세워준다. 많은 연주자들이 즐겨 연주하는 Speak Low는 빠른 템포가 아닌 중간 템포의 연주로 전 곡과 달리 모블리와 모건의 연주에서 여유로움이 느껴진다. Blue Note를 대표하는 연주자답게 모블리와 모건의 연주는 매우 진지하고 깊이가 있다. Blue Note에서는 2장의 앨범만 발표해 아쉬움을 남긴 켈리의 연주는 라인이 분명하고 청아하게 진행된다. 12분이 넘는 Git-Go Blues는 산뜻한 분위기의 곡이다. 때론 경쟁하는 듯한 인상의 연주를 펼친 모블리와 모건 두 사람의 사이좋은 유니즌 연주가 편안하게 다가온다. 소니 롤린스나 존 콜트레인이라는 거장들의 그늘을 언제나 의식해야 했던 모블리였지만 이 곡에서 들려주는 연주는 롤린스나 콜트레인에 결코 뒤지지 않는 창의성과 연주력을 과시한다. 전형적인 하드 밥 스타일을 담고 있는 이 앨범은 자칫 모블리와 모건의 연주 대결에 관심이 모아질 소지가 충분히 있다. 특히 모블리와 비교해서 모건의 테크닉이 더 두드러져 보이는 것이 사실이기 때문이다. 그러나 그러한 관점으로 이 앨범을 듣는다는 것은 정말 아쉬운 일이다. 이 앨범은 모블리의 전성시대가 시작됐음을 알리는 의미를 지닌 앨범으로 연주는 물론 작·편곡에 이르기까지 모블리의 모든 것이 담겨 있다. 레오나드 페더의 말처럼 모블리는 이 앨범을 통해 테너 색소폰의 Middleweight Champion으로서의 모습을 유감없이 보여주고 있는 것이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1574",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1574"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-08",
           "content_kind": "fact",
           "source_keys": [

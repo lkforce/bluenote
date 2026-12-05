@@ -642,6 +642,104 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "이 앨범의 리더인 베니 그린은 50년대 활약한 프랭크 로솔리노, 칼 폰타나, 제이 제이 존슨 등과 같이 화려한 테크닉을 펼치는 연주자와는 달리 트럼본 본래의 슬라이드를 살린 둥글둥글한 톤으로 연주한다. 콜 포터의 I Love You에서는 트럼본의 둥그스름한 톤으로 만들어 가는 테마가 아름답게 연주된다. 특히 프레이즈의 시작을 끄는 그의 버릇과 같은 연주는 인상적이다. 테너와 아름답게 하모니를 이루는 Melba's Mood는 매우 편안하고 개성적인 분위기의 곡이다. 약간 느릿한 트럼본과 대조적으로 조금 빠르게 연주하는 테너 연주를 비교해 보는 것도 재미있는 일일 것이다. 진 아몬즈, 소니 클락, 엘빈 존스 등과 한 달 후에 녹음한 Soul Stirrin' (BN 1599)와 비교해서 강렬함은 떨어지지만 매끄럽고 부드러운 재즈를 즐기는 사람들에겐 더없이 좋은 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1587",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1587"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "베니 그린이 Blue Note에서 활동한 지 1년이 채 되지 않은 짧은 기간이었지만, 그동안 거둔 수확은 대단히 많았다. 명연주자이면서도 그를 대표할 만한 결정적인 앨범이 없다는 이야기를 많이 듣긴 했지만 Blue Note에서 발표한 3장의 앨범은 그의 대표작으로 보기에 충분할 만큼 완성도가 높은 작품들이다. 이 앨범은 그 가운데 가장 사랑받는 것으로 다양함이 있는 섹스텟 편성의 연주가 담겨 있다. Soul Stirrin'과 Lullaby Of The Doomed에서는 밥 곤잘레스의 구수한 보컬을 들을 수 있다. 그는 47년 초 첫 번째 리더작을 Blue Note 최초의 Be Bop 녹음으로 남겼고, 50년대에는 지미 스미스를 발견해 Blue Note에 소개한 알프레드 라이언과는 친분이 깊은 사람이다. 두 대의 테너와 소니 클락의 피아노가 좋은 앙상블을 이루는 때론 차분하고 때론 열정적인 분위기의 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1599",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1599"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-08",
           "content_kind": "fact",
           "source_keys": [

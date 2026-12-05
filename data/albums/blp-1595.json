@@ -342,6 +342,55 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "마일즈 데이비스가 뮤트 트럼펫으로 Autumn Leaves를 연주한다. 이런 아이디어가 떠오른 순간부터 이 앨범은 불후의 명반이 될 운명에 놓였다고 해도 과언이 아닐 것이다. 이 곡의 인트로는 당시 마일즈가 심취돼 있었던 아마드 자말의 연주에서 아이디어를 얻었고 여기에 이어지는 수정처럼 빛나는 뮤트가 만들어 내는 우아한 여운, 이러한 연주는 이 곡이 다른 어떤 연주보다도 뛰어난 명연주로 일컬어지는 이유일 것이다. 여기에 섬세한 연주를 펼치는 아트 블레키의 서포트도 매우 중요한 요소 중 하나다. 타이틀곡 Somethin' Else를 비롯한 모든 곡에서 케논볼의 펑키한 색채가 농후하지만 마일즈 데이비스가 멜로디 라인을 연주하는 것으로 인해 펑키함 가운데 우아함이 느껴지는 점은 이 앨범의 매력 가운데 하나이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1595",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1595"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-08",
           "content_kind": "fact",
           "source_keys": [

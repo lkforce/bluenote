@@ -3039,6 +3039,496 @@
     },
     {
       "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Blue Note를 대표하는 피아니스트인 호레이스의 초기 대표작이다. 호레이스 실버와 재즈 메신저스라는 이름으로 발표되긴 했지만 재즈 메신저스 결성 직전, 호레이스 실버의 이름으로 녹음된 두 장의 10인치 음반을 하나로 모아서 발표한 것이다. 총 8곡 가운데 1곡을 제외하고는 모두 실버의 작품으로 그의 음악적 재능이 가득한 앨범이다. 테너와 트럼펫의 유니즌으로 시작되는 Room 608, 실버 - 왓킨스 - 블레키로 이어지는 리듬 섹션의 산뜻한 리듬감이 무척이나 돋보인다. 첫 솔리스트인 도햄의 트럼펫 연주는 창조적인 멜로디 라인을 만들어 가는 면에서 결코 뒤지지 않는 연주를 들려준다. 실버의 연주는 왼손과 오른손의 확연한 차이가 느껴지는 건반 터치가 무척 강한 인상을 남긴다. 느린 템포의 우아한 분위기가 일품인 Creepin' In은 강렬한 하드 밥 연주와는 또 다른 느낌을 전해준다. 감정의 절제와 서로의 연주 영역을 존중하는 듯한 연주자들의 사려 깊은 모습이 전해진다. 슬로 템포의 곡이지만 실버의 콤핑에서는 약간 빠른 템포의 펑키감이 느껴진다. Stop Time에서는 시원스러운 케니 도햄의 트럼펫 연주가 돋보인다. 이에 뒤질세라 시원스러운 폭포수와 같은 모블리의 연주가 뒤를 이어 등장한다. 너무나 잘 알려진 멜로디의 The Preacher는 실버의 펑키한 연주와 모블리와 도햄의 앙상블도 일품이다. 각 솔리스트들의 연주는 그다지 고난도의 테크닉도 화려한 멜로디 라인을 뽑아내지도 않는다. 다만 편안한 분위기의 멜로디 라인만을 연주하지만 들을수록 익숙한 멜로디가 귓가에 오래 맴도는 것은 이 곡만의 매력일 것이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1518",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1518"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Blue Note의 대표적인 알토 연주자인 루 도널드슨이 12인치로 발표한 첫 번째 리더작이다. 52년과 54년에 각각 녹음된 10인치 앨범인 5021, 5055 두 장의 음반을 모아 둔 앨범으로 Quartet, Quintet, Sextet 등 다양한 편성을 통해 뛰어난 연주를 선보이고 있다. 익숙한 멜로디의 곡 If I Love Again에서는 찰리 파커의 영향이 짙게 느껴지는 도널드슨의 알토 연주를 들을 수 있다. 도널드슨만의 블루지한 연주가 인상적인 Lou's Blues, 호레이스 실버가 작곡한 라틴풍의 Roccus 등 Blue Note의 간판 연주자다운 연주가 가득하다. 찰리 파커의 영향을 많이 받기는 했지만 자신만의 독특한 블루지한 필링을 통해 전형적인 Blue Note의 사운드를 만들어 내고 있다. 후에 그가 추구하는 펑키한 스타일의 음악과 비교해 보면 아주 대조적인 연주가 담겨 있다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1537",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1537"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "이 앨범은 BN 1537에 이어 발표된 루 도널드슨의 두 번째 12인치 앨범이다. 이 앨범의 녹음은 55년이라고 표기되어 있지만 후에 57년도 녹음인 것으로 확인되었다. 찰리 파커의 계보를 충실하게 이어가는 도널드슨의 대표적인 앨범 가운데 하나다. 아트 테일러의 시원스러운 드러밍과 강렬한 혼 악기들의 연주가 인상적인 Caravan, 찰리 파커가 자주 연주하던 Old Folks와 There Is No Greater Love에서는 도널드슨의 윤기 있는 알토 음색을 통한 정겨운 연주를 통해 그만의 발라드 감각을 드러낸다. L.D.Blues는 허만 포스터의 솔로가 버드, 도널드슨의 백 리프와 일치되는 화려한 연주를 펼친다. 이에 화답하는 도널드슨의 스피디한 연주 또한 압권이다. 연주자들의 재즈에 대한 열정이 진하게 느껴지는 뛰어난 연주가 담긴 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1545",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1545"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Wailing With Lou(BN 1545)에 이어 발표한 도널드슨의 앨범으로 레이 바레토의 콩가를 참여시켜 보다 소울풀한 방향으로 진일보한 사운드를 선보이고 있다. 물론 발라드 2곡과 슬로 블루스 1곡을 선곡해 연주해서 콩가의 색채가 엷어지긴 했지만 말이다. I Won't Cry Any More는 도널드슨의 멋진 알토 연주가 인상적인 곡이다. 이 앨범에서 관심을 끄는 연주자로는 허만 포스터를 꼽을 수 있는데 그는 시각장애인으로 출생했으나 경쾌하고도 명확한 연주를 들려준다. 도널드슨의 작품 Peck Time은 중간 템포의 곡이지만 바레토의 콩가로 인해 흥겨움을 더하는 전형적인 4비트의 곡이다. 도널드슨의 맑은 알토이지만 두터움이 느껴지는 톤으로 정감 있는 프레이즈와 정확한 음정으로 노래하는 듯한 연주는 어느 면으로 보나 최고 연주자다움이 서려 있다. 이런 재능을 지닌 도널드슨이 후에 Soul Jazz 스타일을 대표하는 연주자가 된 것은 당연한 일이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1566",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1566"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "뮤지션에게 있어서 자신의 생일날 리더 앨범을 발표한다는 것은 매우 의미 있는 일일 것이다. 거기다가 그 앨범이 자신의 첫 번째 리더작일 경우에는 그 즐거움은 배가될 것이다. 이 앨범은 소니 클락에게 바로 그러한 즐거움을 안겨주었다. Blue Note에 등장한 지 한 달밖에 되지 않은 클락에게 알프레드 라이언은 레코딩 기회를 부여한다. 3대의 관악기가 펼치는 풍부한 연주가 돋보이는 타이틀곡 Dial \"S\" For Sonny, 첫 번째 리더작이라고는 생각되지 않을 만큼 편안하고 자연스러운 멜로디로 시작되는 It Could Happen To You에서는 파머의 트럼펫이 더할 나위 없이 아름다운 멜로디를 연주한다. 라이언이 클락에게 준 믿음을 저버리지 않는 뛰어난 연주가 담긴 앨범이다. 이후 소니 클락은 호레이스 실버의 뒤를 이어 Blue Note의 하우스 피아니스트로 수많은 세션에서 그 얼굴을 내밀게 된다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1570",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1570"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "커티스 풀러를 제외한 모든 연주자가 교체되었지만 전작 BN 1570과 동일한 편성으로 녹음된 앨범이다. A면의 3곡에서 클락의 리더작 가운데 가장 격렬한 연주가 선보이고 B면에 수록된 2곡에서는 본래 자신의 모습이 담겨 있다. 생애 단 한 번이라고 할 수 있는 콜트레인과의 연주만으로 앨범의 가치가 높아질 수 있겠지만 사실 이 두 사람의 음악은 상당히 이질적이다. With A Song In My Heart에서는 밝은 톤으로 질주하는 버드의 트럼펫을 뒤따라 무수한 음들을 쏟아붓는 콜트레인의 격렬한 연주가 이어진다. Come Rain Or Come Shine에서는 발라드의 명수로서의 풀러의 연주가 담겨 있다. 클락은 A면에서는 프론트 라인에 위축된 인상의 연주를 펼치지만 B면에서는 기분 좋은 연주를 펼쳐 다른 솔리스트들을 대하는 피아니스트의 유연한 대응을 잘 보여주고 있다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1576",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1576"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Blue Note의 하우스 피아니스트인 소니 클락의 피아노 트리오 앨범으로 리드 마일즈에 의한 앨범 커버가 돋보이는 앨범이다. 클락의 경우 뛰어난 연주력과 번뜩이는 음악적 재능을 지녔음에도 불구하고 미국에서는 그다지 인기가 높지 않았다. 첫 곡 Be-Bop은 마일즈 데이비스의 첫 번째 황금 퀸텟 멤버들이 펼치는 스피디한 리듬감과 어우러지는 클락의 뛰어난 연주가 담겨 있다. 드러머 존스의 화려한 드러밍이 멋진 리듬의 향연을 펼치는 Two Bass Hit, 잘 알려진 스탠더드 Softly As In A Morning Sunrise에서는 유연하게 펼쳐지는 클락의 피아노와 부드러움을 깊이 간직한 리듬 섹션의 산뜻한 리듬 감각이 두드러진다. 팬들보다는 뮤지션들에게 더 신뢰를 받았던 소니 클락, 32세의 젊은 나이에 세상을 등져 연주자로서는 10년도 되지 않는 짧은 기간 동안 활동한 것이 아쉽지만 그가 남긴 충실한 음악들은 오래도록 기억에 남을 것이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1579",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1579"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Blue Note의 하우스 피아니스트인 소니 클락의 대표적인 앨범으로 아트 파머, 잭키 맥린, 폴 챔버스와 필리 조 존스가 참여했다. 앨범 타이틀곡 Cool Struttin'은 매우 익숙하고 편안한 멜로디의 곡으로 파머와 맥린의 여유만만한 연주로 시작된다. 파머와 맥린의 테마 연주에 이어지는 클락의 솔로는 정말 소박하고 순수한 멜로디 라인을 만들어 낸다. 후에 하드 밥 스타일에 있어서 중요한 역할을 하게 되는 맥린의 연주는 이전에도 이후에도 찾아보기 힘든 여유롭고 부드러운 톤을 선보인다. 필리 조 존스의 시원스러운 드럼 솔로로 시작되는 Sippin' At Bells에서는 재즈 사상 최고의 리듬 섹션이 펼치는 환상의 리듬감을 느낄 수 있다. 클락의 솔로는 템포라는 면에서는 빠른 연주를 선보이지만 기교를 부리지 않고 질서정연한 멜로디 라인을 만들어 간다. 뒤를 이어 알토 색소폰의 매력적인 톤으로 산뜻한 라인을 만들어 가는 맥린의 연주는 강한 인상을 남긴다. 파머의 트럼펫은 찢어질 듯한 가냘픈 고음역보다는 풍부함이 느껴지는 중음역에서의 안정적인 연주를 펼쳐 간다. 소니 클락은 미국에서보다 일본에서 더 절대적인 인기를 얻고 있는데 이는 그의 연주에서 느껴지는 우울함과 어두운 점이 그랜트 그린의 음악과 그 맥을 같이하기 때문이라고 한다. 발표될 당시에는 4곡만이 수록되었지만 녹음 당일에는 Royal Flush와 Lover도 함께 녹음되었었다. 이후 소니 클락은 마약 문제와 다른 레이블에서의 녹음 등의 이유로 Blue Note에서의 다음 리더작은 4년이 지난 61년도에서야 발표하게 된다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1588",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1588"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Swing & Soul (BN 1566)에 이어 녹음된 앨범으로 리더인 루 도널드슨을 중심으로 도날드 버드, 커티스 풀러로 이어지는 프론트 라인과 소니 클락의 피아노가 만들어 내는 최상의 하드 밥 사운드가 담긴 앨범이다. Sputnik에서 펼쳐지는 도널드슨의 혀를 내두를 정도로 빠르고 정확한 연주를 듣고 있노라면 긴장감을 조금도 늦출 수 없다. 그 뒤를 잇는 풀러와 버드의 연주 또한 도널드슨의 그것과 동일한 느낌을 전해준다. 조이너의 베이스 라인으로 시작되는 오리지널 블루스 곡 Strollin' In은 도널드슨의 개성이 담긴 매력적인 곡이다. 앨범 전체에 흐르는 도널드슨의 빛나는 알토 색소폰의 음색과 수려한 애드립은 듣는 이를 압도하기에 충분하다. 23세의 풀러가 펼치는 파워풀한 트럼본 연주도 놓치기 아까운 연주다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1591",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1591"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Blue Note의 일련번호가 1500번대의 끝이 가까워짐에 따라 4000번대를 예측할 수 있는 앨범들이 속속 등장하였는데 이 작품이 바로 그 전형적인 예라고 할 수 있다. 주지하다시피 루 도널드슨은 찰리 파커의 직계로 알려져 있었지만 슬로 블루스나 발라드 곡에서 펼쳐지는 연주를 통해 이미 그만의 스타일을 확립하고 있었다. Wailing With Lou(BN 1545), Swing And Soul (BN 1566) 앨범에서는 그러한 그의 개성을 앞세워 연주한 대표작들이다. 그러나 이 앨범은 앞선 앨범들과는 달리 Soul-Funky한 스타일의 연주를 선보이면서 4000번대 초기로 직결되는 Soul Jazz 스타일의 개막을 알리고 있다. Move, The Masquerade Is Over 등 모든 곡에서 1500번대 Blue Note의 스타일을 유지하면서도 즐거움과 경쾌함을 강조한 도널드슨의 가장 인기 있는 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1593",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1593"
+      }
+    },
+    {
+      "fields": {
         "notes": {
           "checked_on": "2026-11-07",
           "content_kind": "fact",

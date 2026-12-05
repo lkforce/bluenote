@@ -942,6 +942,153 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "LP로 발매될 당시 A, B면 모두 하나의 혼으로만 연주되는 슬로 발라드로 시작했던 이 앨범은 트럼본의 다음 세대를 이어나갈 젊은 연주자의 미래가 담긴 Blue Note에서의 첫 번째 리더작이다. 풀러의 풍부한 감성이 가득 담긴 멜로디 라인으로 시작되는 A Lovely Way To Spend An Evening은 깊은 내면이 그대로 드러나는 곡이다. 후에 아트 블레키의 재즈 메신저스에 참여하게 되는 바비 티몬즈의 연주는 재즈 메신저스 참여 이후 보여주는 강렬한 연주는 아니지만 사뿐사뿐한 건반 터치가 일품이다. 풍부한 관악기의 매력을 담은 Hugore, 오스카 베티포드가 작곡한 리듬감 멋진 곡 Oscalypso 등 앨범 전체를 통해 풀러의 따스한 트럼본 연주의 진면목을 느낄 수 있다. 풀러의 진가는 알프레드 라이언에게 그를 소개한 버드 파웰의 말 한마디에서 그대로 드러난다. “Man, that cat can blow!”\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1567",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1567"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "알프레드 라이언을 명프로듀서라고 말하는 이유 가운데 하나는 훌륭한 기획력 때문이다. 특히 신인 연주자의 앨범 기획에서 더욱 빛을 발하는데 라이언은 트럼본의 매력인 저음을 돋보이게 하기 위해 바리톤 색소폰을 기용했다. 트럼본과 바리톤이 이루어 내는 웅장한 저음역의 향연이 담긴 Algonquin, 풀러의 작곡 능력이 잘 반영된 Nita's Waltz는 트럼본과 바리톤의 따스한 음색과 조화를 이루는 클락의 피아노 연주가 좋은 곡이다. 휴스턴의 바리톤이 펼쳐 내는 아름다운 발라드 Again, 그리고 오리지널 라이너를 쓴 레오나드 페더가 완벽하다고 언급한 Pick Up에서는 다섯 코러스나 되는 솔로를 숨도 쉬지 않고 연주하는 풀러의 놀랄 만한 연주가 담겨 있다. 이 앨범은 풀러의 앨범들 가운데 덜 알려진 앨범으로 연주자들의 연주도 뛰어나지만 역시 알프레드 라이언의 탁월한 기획력이 가장 돋보인다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1572",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1572"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "디트로이트로부터 22세의 젊은 나이에 뉴욕으로 이주한 커티스 풀러는 이주하던 1957년 자신의 첫 번째 메이저에서의 앨범인 New Trombone(기차 정거장에 서 있는 커버)을 프레스티지 레이블에서 발표한다. 그로부터 며칠 후 레드 갈란드와 함께 연주한 앨범을 발표했고, 이후 Blue Note에서 3장의 리더작을 계속 발표해 그가 촉망받는 젊은 연주자임을 입증했다. Little Messenger는 시원스러운 리듬 섹션과 멋진 조화를 이루어 내는 관악기들의 연주가 일품이다. 아프로 쿠반적인 분위기의 Quantrale는 풍부한 성량이 듣는 이의 귀를 넉넉하게 해주는 곡이다. 베이스 연주자 조지 터커의 보잉(bowing)과 풀러의 트럼본만으로 시작되는 듀엣 곡 Carvon은 이 앨범에서 가장 독특한 곡으로 트럼본의 속 깊은 음색을 느낄 수 있는 묘미가 담긴 곡이다. Blue Note의 하우스 피아니스트인 소니 클락의 생동감 넘치는 연주도 매우 중요한 역할을 하고 있다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1583",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1583"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-08",
           "content_kind": "fact",
           "source_keys": [

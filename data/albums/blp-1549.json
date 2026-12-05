@@ -942,6 +942,153 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "이 앨범은 시카고 출신의 두 테너 연주자 클리프 조던과 존 길모어의 테너 배틀이 인상적으로 펼쳐진다. 그들이 음악을 공부한 시카고의 고등학교 선배가 테너 색소폰을 가장 빠르게 연주하는 쟈니 그리핀이었다. 56년 그리핀이 Blue Note에서 앨범을 발표한 후 조던과 길모어에게도 레코딩의 기회가 주어졌고 54년 버드 랜드에서 행해졌던 기념비적인 앨범 A Night At Birdland(BN 1521, 1522)에 참여한 리듬 섹션이 이들의 연주를 든든하게 뒷받침해 준다. 두 대의 테너가 사이좋게 멜로디를 연주하는 라틴풍의 Bo-Til, 길모어의 적극적이고 도전적인 코드 연주와 더블 타이밍이라 불리는 리듬 섹션의 긴장감 넘치는 연주가 돋보이는 Blue Lights 등 두 명의 테너 연주자가 펼치는 강력한 잼 세션의 열기가 담긴 숨겨진 보석 같은 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1549",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1549"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "BN 1549를 통해 좋은 연주를 들려주었던 클리프 조던의 두 번째 앨범으로 조던의 리더작이긴 하지만 조던을 포함한 4명의 관악기 연주자들의 동등한 연주에 의한 잼 세션 형식의 앨범이다. 레이 브라이언트의 경쾌한 피아노로 시작되는 Not Guilty에서는 4대의 관악기에 의한 풍부한 울림이 인상적이다. 익숙한 멜로디의 Beyond The Blue Horizon은 연주자들의 따스함이 가득한 연주가 더할 나위 없이 좋은 곡이다. 꼬리에 꼬리를 물며 4대의 관악기가 뽑아내는 솔로는 누구 하나에게 집중되지 않은 공평한 연주라 하겠다. 모건을 제외한 나머지 연주자들은 자기주장이 강한 연주자들이 아니라 이런 연주자들의 세션은 자칫하면 느릿하고 맥 빠진 듯 싱거운 연주가 될 가능성이 크다. 하지만 이 앨범의 경우 알프레드 라이언의 역량에 의해 꽉 짜인 연주를 담고 있다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1565",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1565"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "시카고 출신의 테너 연주자 클리프 조던이 마지막으로 Blue Note에서 발표한 리더작으로 호레이스 실버 퀸텟의 분위기와 Bop 분위기의 연주가 균형 있게 연주되고 있다. 호레이스 실버의 퀸텟에서 함께 연주했던 트럼페터 아트 파머를 상대로 젊음이 넘치는 연주를 선보인다. Laconia에서는 조던의 작곡 실력을 유감없이 선보인다. 적당한 긴장감과 어우러지는 편안한 멜로디 라인과 리듬감이 좋은 곡이다. 수록곡 가운데 가장 하드한 연주가 담긴 Cliff Craft, 앞선 세 곡과 다른 분위기로 시작되는 Confirmation은 Be Bop 시대의 연주를 그대로 재현하는 듯한 인상의 곡이다. 이 앨범은 조던의 매력인 드라마틱한 전개보다는 중음역을 많이 활용한 전형적인 하드 밥 스타일의 연주를 들려주고 있다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1582",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1582"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-08",
           "content_kind": "fact",
           "source_keys": [

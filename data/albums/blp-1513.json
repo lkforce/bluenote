@@ -942,6 +942,153 @@
     {
       "fields": {
         "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "디지 길레스피 이후 가장 독창적인 트럼페터인 테드 존스의 Blue Note에서의 첫 번째 리더작이다. 테드는 행크, 엘빈 존스와 함께 존스 3형제의 한 사람이다. 디트로이트 출신의 존스, 플라나간, 버렐과 함께했다. 테드는 고음역에서의 강렬한 연주보다는 느긋하고 여유로운 연주를 선호했다. 특히 그는 작·편곡에 뛰어나 후에 테드 존스 - 멜 루이스 빅밴드를 결성해 좋은 음악을 선보인다. 존스의 소프트한 트럼펫과 미첼의 부드러운 색소폰 연주가 편안한 분위기를 만들어 내는 Blue Room, 조금 빠른 템포의 멋진 스윙감이 돋보이는 Tariff, 존스와 버렐의 기타가 만들어 내는 완벽한 하모니가 돋보이는 발라드 곡 Little Girl Blue 등 존스의 부드러운 음색을 통한 편안한 음악이 가득한 앨범으로 연주보다는 작·편곡에 비중을 둔 앨범이라 하겠다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1513",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1513"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "Magnificent라는 별명으로 불렸던 테드 존스의 두 번째 Blue Note에서의 앨범이다. 당시 자신이 참여하고 있던 카운트 베이시 악단이 즐겨 연주하던 April In Paris를 작은 편성으로 편곡해 색다른 느낌으로 연주한다. 베리 헤리스, 퍼시 히스 그리고 맥스 로치로 이어지는 리듬 섹션의 차분한 연주와 어우러지는 존스의 무게감 넘치는 연주는 확실히 뛰어나다. 익숙한 멜로디의 If I Love Again에서는 로치의 시원한 심벌 연주가 곡의 분위기를 이끌어 간다. 존스의 예측하기 힘든 멜로디 라인의 전개는 그가 왜 디지 길레스피 이후 최고의 연주자로 인정받는지를 잘 입증해 준다. 10분이 넘는 Thedia는 존스의 작곡과 편곡에 대한 재능이 드러난 곡이다. 정교하게 전개되는 하모니 감각은 후에 그가 멜 루이스와 더불어 빅 밴드를 이끌어 갔던 원동력이다. 돋보이는 연주보다는 하나의 완벽한 음악을 추구했던 존스의 의도가 잘 반영된 앨범이다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1527",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1527"
+      }
+    },
+    {
+      "fields": {
+        "body": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "The Magnificent Vol. 3이라는 타이틀이 붙었지만 실제로 Vol. 2는 존재하지 않는다(아마도 테드 존스의 Blue Note에서 발표한 세 번째 리더작이기 때문에 이런 타이틀이 붙은 듯하다). 이 앨범은 카운트 베이시 오케스트라 시절 동료였던 베니 파웰과 존스의 친동생 엘빈을 참여시킨 섹스텟 편성의 연주와 BN 1527에 수록되지 않았던 1곡을 포함하고 있다. 트럼펫, 트럼본, 알토 색소폰이 꼬리에 꼬리를 물며 연주하는 묘미가 담긴 Slipped Again, 테드의 뛰어난 작·편곡 솜씨가 일품인 Thadrack, BN 1527의 미수록곡 I've Got A Crush On You는 테드의 연주가 돋보이는 발라드 곡으로 깊고 그윽하게 울려 퍼지는 트럼펫이 정말 인상적이다. 테드의 뛰어난 연주와 함께 살아 있는 리듬감을 만들어 가는 엘빈의 드러밍 또한 돋보인다.\n(source:Bluenote1500, EMI Music KOREA)",
+          "verification": "UNVERIFIED"
+        },
+        "content_type": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "inference",
+          "verification": "UNVERIFIED"
+        },
+        "display_order": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": 2000,
+          "verification": "UNVERIFIED"
+        },
+        "title": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "간추린 앨범 배경 · 사용자 작성",
+          "verification": "UNVERIFIED"
+        },
+        "verification_status": {
+          "checked_on": "2026-12-05",
+          "content_kind": "interpretation",
+          "source_keys": [],
+          "unknown_reason": null,
+          "value": "unverified",
+          "verification": "UNVERIFIED"
+        }
+      },
+      "key": "owner-card-summary-blp-1546",
+      "kind": "album_stories",
+      "links": {
+        "album_key": "blp-1546"
+      }
+    },
+    {
+      "fields": {
+        "body": {
           "checked_on": "2026-11-07",
           "content_kind": "fact",
           "source_keys": [
