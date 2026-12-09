@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'my-blue-note-shell-92e97a68e1fd10b6fa16';
+const CACHE = 'my-blue-note-shell-f2f97348ff06e3da7008';
 const SHELL = ['/bluenote/assets/css/site.css','/bluenote/assets/icons/app-192.png','/bluenote/assets/icons/app-512.png'];
 self.addEventListener('install', event => { event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL))); });
 self.addEventListener('activate', event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('my-blue-note-shell-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())); });
