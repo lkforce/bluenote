@@ -211,3 +211,5 @@
 .original-source{font-size:11px;color:#31617c;margin:20px 0 0}.original-source a{text-decoration:underline;text-underline-offset:3px}
 .simple-album .discogs-attribution{font-size:10px;line-height:1.65;color:#657b8b}
 @media(max-width:760px){.simple-album .section-links{gap:7px;margin:18px 0 24px}.simple-album .section-links a{font-size:11px;padding:10px 8px}.simple-album .visual-guide-section{padding:22px 18px}.simple-album .visual-guide-section>h2{font-size:20px}.instrument-grid,.lp-sides{grid-template-columns:1fr}.lp-sides{gap:24px}.instrument-card{padding-block:9px}.simple-album #history .claim-value,.simple-album #history .summary-body{font-size:14px}.lp-track-list li{font-size:14px}}
+
+.pwa-controls{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding-block:20px;font-size:13px}.pwa-controls button{border:1px solid #c6aa72;background:#102d4b;color:#fff;padding:10px 16px;border-radius:5px;cursor:pointer;font:inherit}.pwa-controls [hidden]{display:none}.pwa-controls p{flex-basis:100%}

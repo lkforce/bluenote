@@ -1,0 +1,26 @@
+{
+  "background_color": "#0a192f",
+  "description": "Blue Note 재즈 음반 아카이브",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any maskable",
+      "sizes": "192x192",
+      "src": "/bluenote/assets/icons/app-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any maskable",
+      "sizes": "512x512",
+      "src": "/bluenote/assets/icons/app-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "/bluenote/",
+  "lang": "ko",
+  "name": "MY BLUE NOTE",
+  "scope": "/bluenote/",
+  "short_name": "MY BLUE NOTE",
+  "start_url": "/bluenote/",
+  "theme_color": "#0a192f"
+}

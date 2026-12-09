@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a192f">
+  <link rel="manifest" href="/bluenote/manifest.json">
   <title>Lover Man — 트랙 (track-blp-1586-a3) — MY BLUE NOTE</title>
   <meta name="description" content="Lover Man의 공개 검수된 음악·역사 자료와 관련 콘텐츠 및 출처.">
   
@@ -14,6 +16,7 @@
   <meta property="og:url" content="https://lkforce.github.io/bluenote/tracks/track-blp-1586-a3/">
   <link rel="stylesheet" href="/bluenote/assets/css/site.css">
   <script src="/bluenote/assets/js/site.js" defer></script>
+  <script src="/bluenote/assets/js/pwa.js" defer></script>
   <script src="/bluenote/assets/js/discogs-guide.js" defer></script>
   
   <script src="/bluenote/assets/js/search-engine.js" defer></script>
@@ -77,6 +80,7 @@
 
   </main>
   <footer class="site-footer">
+    <div class="container pwa-controls"><button id="pwa-install" type="button" hidden>앱 설치</button><button id="pwa-update" type="button" hidden>새 버전 적용</button><a href="/bluenote/about/#install">휴대폰에 설치하는 방법</a><p id="pwa-state" role="status" hidden></p></div>
     <div class="container footer-inner">
       <div><span class="footer-brand">MY BLUE NOTE</span><p>한 장의 음반, 더 깊은 재즈의 세계.</p></div>
       <div class="footer-note"><span>BLP 1501 — 1600</span><p>음악을 듣고, 기록을 읽고, 오래 이해하기.</p><a href="/bluenote/about/#source-policy">출처와 검증 원칙 →</a></div>
